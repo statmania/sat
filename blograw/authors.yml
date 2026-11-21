@@ -1,0 +1,12 @@
+# Author profiles. Key = slug (authors/<slug>.html). A post belongs to the author whose
+# `name` (or an alias) equals its front-matter `author:`.
+stat-mania:
+  name: Stat Mania
+  aliases: []
+  image: logo.png
+  tagline: Statistics, mathematics and test prep
+  bio: >-
+    Stat Mania is a free site for learning statistics and the computing that
+    goes with it. This blog collects SAT preparation notes and practice.
+  links:
+    - {text: Website, href: "https://www.statmania.info"}

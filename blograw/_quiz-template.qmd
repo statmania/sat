@@ -1,0 +1,30 @@
+---
+# Copy to posts/<topic-slug>.qmd, fill in the front matter and QUIZ data, then delete these comments.
+title: "Topic: SAT Practice Quiz (Interactive)"
+author: "Stat Mania"
+date: "YYYY-MM-DD"            # date +%F
+categories: [SAT, Math, Practice]
+tags: [sat, quiz]
+description: "One sentence for the listing card."
+image: ../img/<slug>.png      # PNG thumbnail; the SVG of the same name goes in the body
+toc: false
+---
+
+Short intro: what the quiz covers and how many questions.
+
+![Caption.](../img/<slug>.svg){fig-alt="Describe the picture."}
+
+```{=html}
+<script>
+/* Each question: q = question, o = options (2 to 8), a = index of the correct option (0 = A),
+   h = hint (optional), e = explanation. Math as $...$ ; a literal dollar sign as \$ . */
+window.QUIZ = [
+ {q: String.raw`If $3x + 5 = 20$, what is $6x - 4$?`,
+  o: [String.raw`14`, String.raw`56`, String.raw`26`, String.raw`10`], a: 2,
+  h: String.raw`Solve for $x$ first.`,
+  e: String.raw`$3x = 15$, so $x = 5$ and $6(5) - 4 = 26$.`},
+];
+</script>
+```
+
+{{< include ../_quiz.html >}}

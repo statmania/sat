@@ -1,0 +1,63 @@
+---
+title: "SAT Math Practice Quiz: Medium Difficulty (Interactive)"
+author: "Stat Mania"
+date: "2026-11-22"
+categories: [SAT, Math, Practice]
+tags: [sat, quiz, algebra, advanced-math, data-analysis, geometry]
+description: "A 10-question SAT Math practice quiz with hints and explanations. Take it interactively or switch to the plain text view."
+image: ../img/interactive-sat-quiz.png
+toc: false
+---
+
+Ten medium-difficulty SAT Math questions covering Algebra, Advanced Math, Problem-Solving and Data Analysis, and Geometry and Trigonometry. Use **Interactive quiz** to answer one question at a time with instant feedback, or **Text view** to read everything, with the answer key, on one page.
+
+![An interactive question with instant feedback and a running score.](../img/interactive-sat-quiz.svg){fig-alt="A quiz card asking 3x + 5 = 20, what is 6x - 4, with option C highlighted green as correct."}
+
+```{=html}
+<script>
+window.QUIZ = [
+ {q: String.raw`If $3x + 5 = 20$, what is the value of $6x - 4$?`,
+  o: [String.raw`14`, String.raw`56`, String.raw`26`, String.raw`10`], a: 2,
+  h: String.raw`First, solve $3x + 5 = 20$ for $x$, then substitute that value into $6x - 4$.`,
+  e: String.raw`Subtracting 5 from both sides gives $3x = 15$, so $x = 5$. Then $6(5) - 4 = 30 - 4 = 26$.`},
+ {q: String.raw`A line in the $xy$-plane passes through the points $(2, 3)$ and $(6, 11)$. What is the slope of the line?`,
+  o: [String.raw`2`, String.raw`$\frac{1}{2}$`, String.raw`4`, String.raw`8`], a: 0,
+  h: String.raw`Recall the slope formula $m = \frac{y_2 - y_1}{x_2 - x_1}$.`,
+  e: String.raw`$m = \frac{11 - 3}{6 - 2} = \frac{8}{4} = 2$.`},
+ {q: String.raw`Which of the following is equivalent to $(2x^2 + 4x - 5) - (x^2 - 3x + 2)$?`,
+  o: [String.raw`$x^2 + x - 3$`, String.raw`$3x^2 + x - 7$`, String.raw`$x^2 + 7x - 3$`, String.raw`$x^2 + 7x - 7$`], a: 3,
+  h: String.raw`Distribute the subtraction ($-1$) to every term in the second parentheses before combining like terms.`,
+  e: String.raw`$2x^2 + 4x - 5 - x^2 + 3x - 2 = (2x^2 - x^2) + (4x + 3x) + (-5 - 2) = x^2 + 7x - 7$.`},
+ {q: String.raw`If $f(x) = 3(x - 2)^2 + 4$, what is the minimum value of $f(x)$?`,
+  o: [String.raw`2`, String.raw`4`, String.raw`3`, String.raw`16`], a: 1,
+  h: String.raw`The squared term is always at least zero. What happens when $(x - 2)^2 = 0$?`,
+  e: String.raw`The function is in vertex form $a(x - h)^2 + k$ with vertex $(2, 4)$. Since $a = 3 > 0$, the parabola opens upward, so the minimum value is $k = 4$.`},
+ {q: String.raw`A store sells notebooks for \$3 each and pens for \$1.50 each. A student buys $x$ notebooks and $y$ pens for a total of \$18, and buys 8 items in total. How many notebooks did the student buy?`,
+  o: [String.raw`4`, String.raw`3`, String.raw`5`, String.raw`2`], a: 0,
+  h: String.raw`Set up two equations: $x + y = 8$ for the items and $3x + 1.5y = 18$ for the cost.`,
+  e: String.raw`From $x + y = 8$, $y = 8 - x$. Then $3x + 1.5(8 - x) = 18 \Rightarrow 1.5x + 12 = 18 \Rightarrow x = 4$.`},
+ {q: String.raw`A data set consists of the numbers $4$, $7$, $10$, $13$, and $k$. If the mean of the data set is $9$, what is the value of $k$?`,
+  o: [String.raw`9`, String.raw`10`, String.raw`11`, String.raw`15`], a: 2,
+  h: String.raw`If the mean of 5 numbers is 9, what must their sum be?`,
+  e: String.raw`The sum must be $5 \times 9 = 45$. Since $4 + 7 + 10 + 13 = 34$, we get $34 + k = 45$, so $k = 11$.`},
+ {q: String.raw`In a right triangle, one of the acute angles has a sine of $\frac{3}{5}$. What is the cosine of that same angle?`,
+  o: [String.raw`$\frac{3}{4}$`, String.raw`$\frac{5}{3}$`, String.raw`$\frac{5}{4}$`, String.raw`$\frac{4}{5}$`], a: 3,
+  h: String.raw`Use $\sin^2\theta + \cos^2\theta = 1$, or picture a right triangle with opposite side 3 and hypotenuse 5.`,
+  e: String.raw`$\left(\frac{3}{5}\right)^2 + \cos^2\theta = 1 \Rightarrow \cos^2\theta = \frac{16}{25}$, so $\cos\theta = \frac{4}{5}$. (It is the 3-4-5 right triangle.)`},
+ {q: String.raw`A circle in the $xy$-plane has the equation $(x - 3)^2 + (y + 4)^2 = 49$. What is the radius of the circle?`,
+  o: [String.raw`3`, String.raw`7`, String.raw`4`, String.raw`49`], a: 1,
+  h: String.raw`Compare with the standard form $(x - h)^2 + (y - k)^2 = r^2$. How is $r$ related to the number on the right?`,
+  e: String.raw`In standard form the right side is $r^2$. Here $r^2 = 49$, so $r = \sqrt{49} = 7$.`},
+ {q: String.raw`What value of $x$ satisfies the equation $\frac{2}{x} + \frac{3}{2x} = 7$?`,
+  o: [String.raw`$\frac{1}{2}$`, String.raw`$\frac{1}{4}$`, String.raw`2`, String.raw`7`], a: 0,
+  h: String.raw`Use the common denominator $2x$ and combine the fractions on the left.`,
+  e: String.raw`$\frac{4}{2x} + \frac{3}{2x} = \frac{7}{2x} = 7 \Rightarrow 7 = 14x \Rightarrow x = \frac{1}{2}$.`},
+ {q: String.raw`A sector of a circle has a central angle of $60^\circ$ and the circle has a radius of $6$. What is the area of this sector?`,
+  o: [String.raw`$2\pi$`, String.raw`$3\pi$`, String.raw`$6\pi$`, String.raw`$12\pi$`], a: 2,
+  h: String.raw`The sector is a fraction of the circle's area $\pi r^2$. What fraction of $360^\circ$ is $60^\circ$?`,
+  e: String.raw`Area $= \frac{60^\circ}{360^\circ} \times \pi (6)^2 = \frac{1}{6} \times 36\pi = 6\pi$.`}
+];
+</script>
+```
+
+{{< include ../_quiz.html >}}

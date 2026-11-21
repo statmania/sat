@@ -1,0 +1,58 @@
+project:
+  type: website
+  render:
+    - "*.qmd"
+    - "posts/*.qmd"
+    - "authors/*.qmd"
+  output-dir: ../blog
+  pre-render: _extensions/blogkit/build_site_data.py
+  post-render: _extensions/blogkit/repair_index.py
+
+blogkit:
+  hero-tagline: "SAT Prep by Stat Mania: strategy, practice and worked examples for Math and Reading & Writing."
+
+website:
+  title: "SAT Prep by Stat Mania"
+  description: "SAT preparation: strategies, worked examples and practice, from Stat Mania."
+  site-url: "https://www.statmania.info/sat/blog/"
+  favicon: logo.png
+  open-graph:
+    image: logo.png
+  twitter-card:
+    image: logo.png
+  google-analytics:
+    tracking-id: "G-BEELJ2ZRED"
+  navbar:
+    background: light
+    logo: logo.svg
+    logo-alt: "Stat Mania logo."
+    left:
+      - {href: "../", text: SAT Home, icon: mortarboard}
+      - {href: index.qmd, text: Blog, icon: house}
+      - {href: tags.qmd, text: Tags, icon: tags}
+      - {href: categories.qmd, text: Categories, icon: collection}
+    right:
+      - {href: "https://www.statmania.info", text: Portal, icon: rocket-takeoff}
+      - {href: about.qmd, text: About, icon: info-circle}
+  page-footer:
+    left: |
+      © 2026 Stat Mania
+
+      Made with [Quarto](https://quarto.org) using [blogkit](https://github.com/statmania/quarto-blogkit)
+    center:
+      - {text: SAT Home, href: "../"}
+      - {text: Tags, href: tags.qmd}
+      - {text: Categories, href: categories.qmd}
+      - {text: About, href: about.qmd}
+      - {text: Portal, href: "https://www.statmania.info"}
+      - {text: RSS, href: index.xml}
+
+format:
+  blogkit-html:
+    css: site.css
+    include-after-body:
+      - starfield-include.html
+      - theme-toggle.html
+    include-in-header:
+      text: |
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">

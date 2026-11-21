@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>SAT Prep by Stat Mania</title>
+<link>https://www.statmania.info/sat/blog/</link>
+<atom:link href="https://www.statmania.info/sat/blog/index.xml" rel="self" type="application/rss+xml"/>
+<description>SAT preparation: strategies, worked examples and practice, from Stat Mania.</description>
+<generator>quarto-1.9.38</generator>
+<lastBuildDate>Sat, 21 Nov 2026 18:00:00 GMT</lastBuildDate>
+<item>
+  <title>SAT Math Sample Questions: One from Each Domain</title>
+  <dc:creator>Stat Mania</dc:creator>
+  <link>https://www.statmania.info/sat/blog/posts/SAT-sample-questions.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p>The SAT Math section is built around four content domains. Below is one representative question from each, with a full worked solution. Try each question first, then open the solution to check your work.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://www.statmania.info/sat/blog/img/sat-math-domains.svg" class="img-fluid figure-img" alt="Four cards showing the SAT Math domains: Algebra, Advanced Math, Problem-Solving and Data Analysis, and Geometry and Trigonometry."></p>
+<figcaption>The four SAT Math content domains.</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Domain</th>
+<th>Topic in this post</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Algebra</td>
+<td>Systems of linear equations</td>
+</tr>
+<tr class="even">
+<td>Advanced Math</td>
+<td>Quadratics and x-intercepts</td>
+</tr>
+<tr class="odd">
+<td>Problem-Solving and Data Analysis</td>
+<td>Percentages</td>
+</tr>
+<tr class="even">
+<td>Geometry and Trigonometry</td>
+<td>Circles in the coordinate plane</td>
+</tr>
+</tbody>
+</table>
+<section id="algebra-systems-of-linear-equations" class="level2">
+<h2 class="anchored" data-anchor-id="algebra-systems-of-linear-equations">1. Algebra: systems of linear equations</h2>
+<p><strong>Question.</strong> Consider the system</p>
+<p><img src="https://latex.codecogs.com/png.latex?%0A2s%20-%20%5Ctfrac%7B1%7D%7B3%7Dt%20=%2010,%20%5Cqquad%205s%20=%20t%20+%2012%20-%20s%20.%0A"></p>
+<p>Which of the following is true about the system?</p>
+<ul>
+<li><ol type="A">
+<li>There are infinitely many solutions.</li>
+</ol></li>
+<li><ol start="2" type="A">
+<li>Solving for <img src="https://latex.codecogs.com/png.latex?s"> gives <img src="https://latex.codecogs.com/png.latex?s%20=%205">.</li>
+</ol></li>
+<li><ol start="3" type="A">
+<li>Solving for <img src="https://latex.codecogs.com/png.latex?t"> gives <img src="https://latex.codecogs.com/png.latex?t%20=%206">.</li>
+</ol></li>
+<li><ol start="4" type="A">
+<li>There are no solutions.</li>
+</ol></li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>Multiply the first equation by <img src="https://latex.codecogs.com/png.latex?3"> to clear the fraction: <img src="https://latex.codecogs.com/png.latex?6s%20-%20t%20=%2030."></li>
+<li>Move the variables in the second equation to the left side: <img src="https://latex.codecogs.com/png.latex?5s%20+%20s%20-%20t%20=%2012%20%5Cimplies%206s%20-%20t%20=%2012."></li>
+<li>The same expression, <img src="https://latex.codecogs.com/png.latex?6s%20-%20t">, cannot equal both <img src="https://latex.codecogs.com/png.latex?30"> and <img src="https://latex.codecogs.com/png.latex?12">. Written as <img src="https://latex.codecogs.com/png.latex?t%20=%206s%20-%2030"> and <img src="https://latex.codecogs.com/png.latex?t%20=%206s%20-%2012">, the equations are two lines with the same slope (<img src="https://latex.codecogs.com/png.latex?6">) and different intercepts, so they are parallel and never meet.</li>
+</ol>
+<p><strong>Correct answer: D.</strong></p>
+</div>
+</div>
+</div>
+</section>
+<section id="advanced-math-quadratics" class="level2">
+<h2 class="anchored" data-anchor-id="advanced-math-quadratics">2. Advanced Math: quadratics</h2>
+<p><strong>Question.</strong> The function <img src="https://latex.codecogs.com/png.latex?f"> is defined by</p>
+<p><img src="https://latex.codecogs.com/png.latex?f(x)%20=%202(x%20-%201)%5E2%20-%2018."></p>
+<p>What is the positive <img src="https://latex.codecogs.com/png.latex?x">-intercept of the graph of <img src="https://latex.codecogs.com/png.latex?y%20=%20f(x)"> in the <img src="https://latex.codecogs.com/png.latex?xy">-plane?</p>
+<ul>
+<li><ol type="A">
+<li><img src="https://latex.codecogs.com/png.latex?1"></li>
+</ol></li>
+<li><ol start="2" type="A">
+<li><img src="https://latex.codecogs.com/png.latex?3"></li>
+</ol></li>
+<li><ol start="3" type="A">
+<li><img src="https://latex.codecogs.com/png.latex?4"></li>
+</ol></li>
+<li><ol start="4" type="A">
+<li><img src="https://latex.codecogs.com/png.latex?7"></li>
+</ol></li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>The <img src="https://latex.codecogs.com/png.latex?x">-intercepts occur where <img src="https://latex.codecogs.com/png.latex?f(x)%20=%200">: <img src="https://latex.codecogs.com/png.latex?2(x%20-%201)%5E2%20-%2018%20=%200."></li>
+<li>Add <img src="https://latex.codecogs.com/png.latex?18"> to both sides and divide by <img src="https://latex.codecogs.com/png.latex?2">: <img src="https://latex.codecogs.com/png.latex?(x%20-%201)%5E2%20=%209."></li>
+<li>Take the square root of both sides, keeping both signs: <img src="https://latex.codecogs.com/png.latex?x%20-%201%20=%20%5Cpm%203."></li>
+<li>Solve for <img src="https://latex.codecogs.com/png.latex?x">: <img src="https://latex.codecogs.com/png.latex?x%20=%204"> or <img src="https://latex.codecogs.com/png.latex?x%20=%20-2">. Only <img src="https://latex.codecogs.com/png.latex?x%20=%204"> is positive.</li>
+</ol>
+<p>Choice B (<img src="https://latex.codecogs.com/png.latex?3">) is the trap of forgetting to add back the <img src="https://latex.codecogs.com/png.latex?1">.</p>
+<p><strong>Correct answer: C.</strong></p>
+</div>
+</div>
+</div>
+</section>
+<section id="problem-solving-and-data-analysis-percentages" class="level2">
+<h2 class="anchored" data-anchor-id="problem-solving-and-data-analysis-percentages">3. Problem-Solving and Data Analysis: percentages</h2>
+<p><strong>Question.</strong> A laptop is on sale for <img src="https://latex.codecogs.com/png.latex?20%5C%25"> off its original price. After the discount, a <img src="https://latex.codecogs.com/png.latex?10%5C%25"> sales tax is added to the discounted price. The customer pays $792 in total. What was the original price?</p>
+<ul>
+<li><ol type="A">
+<li>$880</li>
+</ol></li>
+<li><ol start="2" type="A">
+<li>$900</li>
+</ol></li>
+<li><ol start="3" type="A">
+<li>$950</li>
+</ol></li>
+<li><ol start="4" type="A">
+<li>$990</li>
+</ol></li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>Let <img src="https://latex.codecogs.com/png.latex?P"> be the original price. A <img src="https://latex.codecogs.com/png.latex?20%5C%25"> discount means the customer pays <img src="https://latex.codecogs.com/png.latex?80%5C%25"> of it, or <img src="https://latex.codecogs.com/png.latex?0.80P">.</li>
+<li>A <img src="https://latex.codecogs.com/png.latex?10%5C%25"> tax multiplies that by <img src="https://latex.codecogs.com/png.latex?1.10">: <img src="https://latex.codecogs.com/png.latex?%5Ctext%7Bfinal%20price%7D%20=%201.10%20%5Ctimes%200.80P%20=%200.88P."></li>
+<li>Set this equal to <img src="https://latex.codecogs.com/png.latex?792"> and solve: <img src="https://latex.codecogs.com/png.latex?0.88P%20=%20792%20%5Cimplies%20P%20=%20%5Cfrac%7B792%7D%7B0.88%7D%20=%20900."></li>
+</ol>
+<p>Notice that <img src="https://latex.codecogs.com/png.latex?20%5C%25"> off followed by <img src="https://latex.codecogs.com/png.latex?10%5C%25"> tax is <em>not</em> the same as <img src="https://latex.codecogs.com/png.latex?10%5C%25"> off. The two changes apply to different amounts, so you multiply the factors instead of adding the percentages.</p>
+<p><strong>Correct answer: B.</strong></p>
+</div>
+</div>
+</div>
+</section>
+<section id="geometry-and-trigonometry-circles" class="level2">
+<h2 class="anchored" data-anchor-id="geometry-and-trigonometry-circles">4. Geometry and Trigonometry: circles</h2>
+<p><strong>Question.</strong> In the <img src="https://latex.codecogs.com/png.latex?xy">-plane, a circle has center <img src="https://latex.codecogs.com/png.latex?(3,%20-2)"> and passes through the point <img src="https://latex.codecogs.com/png.latex?(6,%202)">. What is the area of the circle?</p>
+<ul>
+<li><ol type="A">
+<li><img src="https://latex.codecogs.com/png.latex?5%5Cpi"></li>
+</ol></li>
+<li><ol start="2" type="A">
+<li><img src="https://latex.codecogs.com/png.latex?10%5Cpi"></li>
+</ol></li>
+<li><ol start="3" type="A">
+<li><img src="https://latex.codecogs.com/png.latex?25%5Cpi"></li>
+</ol></li>
+<li><ol start="4" type="A">
+<li><img src="https://latex.codecogs.com/png.latex?50%5Cpi"></li>
+</ol></li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>The distance from the center to a point on the circle is the radius. Use the distance formula (or the Pythagorean theorem): <img src="https://latex.codecogs.com/png.latex?r%20=%20%5Csqrt%7B(6%20-%203)%5E2%20+%20(2%20-%20(-2))%5E2%7D%20=%20%5Csqrt%7B3%5E2%20+%204%5E2%7D%20=%20%5Csqrt%7B25%7D%20=%205."></li>
+<li>Substitute <img src="https://latex.codecogs.com/png.latex?r%20=%205"> into <img src="https://latex.codecogs.com/png.latex?A%20=%20%5Cpi%20r%5E2">: <img src="https://latex.codecogs.com/png.latex?A%20=%20%5Cpi%20(5)%5E2%20=%2025%5Cpi."></li>
+</ol>
+<p>Choice A (<img src="https://latex.codecogs.com/png.latex?5%5Cpi">) comes from using the radius as if it were the area’s coefficient, and D (<img src="https://latex.codecogs.com/png.latex?50%5Cpi">) from doubling the squared radius.</p>
+<p><strong>Correct answer: C.</strong></p>
+</div>
+</div>
+</div>
+</section>
+<section id="how-to-use-these-questions" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-use-these-questions">How to use these questions</h2>
+<ul>
+<li>Time yourself: aim for about 1 to 1.5 minutes per question.</li>
+<li>If you got one wrong, write down <em>why</em> before moving on.</li>
+<li>Look for the same pattern in the next practice set.</li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>SAT</category>
+  <category>Math</category>
+  <category>Practice</category>
+  <guid>https://www.statmania.info/sat/blog/posts/SAT-sample-questions.html</guid>
+  <pubDate>Sat, 21 Nov 2026 18:00:00 GMT</pubDate>
+  <media:content url="https://www.statmania.info/sat/blog/img/sat-math-domains.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+<item>
+  <title>SAT Math Practice Quiz: Medium Difficulty (Interactive)</title>
+  <dc:creator>Stat Mania</dc:creator>
+  <link>https://www.statmania.info/sat/blog/posts/interactive-sat-quiz.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+<p>Ten medium-difficulty SAT Math questions covering Algebra, Advanced Math, Problem-Solving and Data Analysis, and Geometry and Trigonometry. Use <strong>Interactive quiz</strong> to answer one question at a time with instant feedback, or <strong>Text view</strong> to read everything, with the answer key, on one page.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://www.statmania.info/sat/blog/img/interactive-sat-quiz.svg" class="img-fluid figure-img" alt="A quiz card asking 3x + 5 = 20, what is 6x - 4, with option C highlighted green as correct."></p>
+<figcaption>An interactive question with instant feedback and a running score.</figcaption>
+</figure>
+</div>
+<script>
+window.QUIZ = [
+ {q: String.raw`If $3x + 5 = 20$, what is the value of $6x - 4$?`,
+  o: [String.raw`14`, String.raw`56`, String.raw`26`, String.raw`10`], a: 2,
+  h: String.raw`First, solve $3x + 5 = 20$ for $x$, then substitute that value into $6x - 4$.`,
+  e: String.raw`Subtracting 5 from both sides gives $3x = 15$, so $x = 5$. Then $6(5) - 4 = 30 - 4 = 26$.`},
+ {q: String.raw`A line in the $xy$-plane passes through the points $(2, 3)$ and $(6, 11)$. What is the slope of the line?`,
+  o: [String.raw`2`, String.raw`$\frac{1}{2}$`, String.raw`4`, String.raw`8`], a: 0,
+  h: String.raw`Recall the slope formula $m = \frac{y_2 - y_1}{x_2 - x_1}$.`,
+  e: String.raw`$m = \frac{11 - 3}{6 - 2} = \frac{8}{4} = 2$.`},
+ {q: String.raw`Which of the following is equivalent to $(2x^2 + 4x - 5) - (x^2 - 3x + 2)$?`,
+  o: [String.raw`$x^2 + x - 3$`, String.raw`$3x^2 + x - 7$`, String.raw`$x^2 + 7x - 3$`, String.raw`$x^2 + 7x - 7$`], a: 3,
+  h: String.raw`Distribute the subtraction ($-1$) to every term in the second parentheses before combining like terms.`,
+  e: String.raw`$2x^2 + 4x - 5 - x^2 + 3x - 2 = (2x^2 - x^2) + (4x + 3x) + (-5 - 2) = x^2 + 7x - 7$.`},
+ {q: String.raw`If $f(x) = 3(x - 2)^2 + 4$, what is the minimum value of $f(x)$?`,
+  o: [String.raw`2`, String.raw`4`, String.raw`3`, String.raw`16`], a: 1,
+  h: String.raw`The squared term is always at least zero. What happens when $(x - 2)^2 = 0$?`,
+  e: String.raw`The function is in vertex form $a(x - h)^2 + k$ with vertex $(2, 4)$. Since $a = 3 > 0$, the parabola opens upward, so the minimum value is $k = 4$.`},
+ {q: String.raw`A store sells notebooks for \$3 each and pens for \$1.50 each. A student buys $x$ notebooks and $y$ pens for a total of \$18, and buys 8 items in total. How many notebooks did the student buy?`,
+  o: [String.raw`4`, String.raw`3`, String.raw`5`, String.raw`2`], a: 0,
+  h: String.raw`Set up two equations: $x + y = 8$ for the items and $3x + 1.5y = 18$ for the cost.`,
+  e: String.raw`From $x + y = 8$, $y = 8 - x$. Then $3x + 1.5(8 - x) = 18 \Rightarrow 1.5x + 12 = 18 \Rightarrow x = 4$.`},
+ {q: String.raw`A data set consists of the numbers $4$, $7$, $10$, $13$, and $k$. If the mean of the data set is $9$, what is the value of $k$?`,
+  o: [String.raw`9`, String.raw`10`, String.raw`11`, String.raw`15`], a: 2,
+  h: String.raw`If the mean of 5 numbers is 9, what must their sum be?`,
+  e: String.raw`The sum must be $5 \times 9 = 45$. Since $4 + 7 + 10 + 13 = 34$, we get $34 + k = 45$, so $k = 11$.`},
+ {q: String.raw`In a right triangle, one of the acute angles has a sine of $\frac{3}{5}$. What is the cosine of that same angle?`,
+  o: [String.raw`$\frac{3}{4}$`, String.raw`$\frac{5}{3}$`, String.raw`$\frac{5}{4}$`, String.raw`$\frac{4}{5}$`], a: 3,
+  h: String.raw`Use $\sin^2\theta + \cos^2\theta = 1$, or picture a right triangle with opposite side 3 and hypotenuse 5.`,
+  e: String.raw`$\left(\frac{3}{5}\right)^2 + \cos^2\theta = 1 \Rightarrow \cos^2\theta = \frac{16}{25}$, so $\cos\theta = \frac{4}{5}$. (It is the 3-4-5 right triangle.)`},
+ {q: String.raw`A circle in the $xy$-plane has the equation $(x - 3)^2 + (y + 4)^2 = 49$. What is the radius of the circle?`,
+  o: [String.raw`3`, String.raw`7`, String.raw`4`, String.raw`49`], a: 1,
+  h: String.raw`Compare with the standard form $(x - h)^2 + (y - k)^2 = r^2$. How is $r$ related to the number on the right?`,
+  e: String.raw`In standard form the right side is $r^2$. Here $r^2 = 49$, so $r = \sqrt{49} = 7$.`},
+ {q: String.raw`What value of $x$ satisfies the equation $\frac{2}{x} + \frac{3}{2x} = 7$?`,
+  o: [String.raw`$\frac{1}{2}$`, String.raw`$\frac{1}{4}$`, String.raw`2`, String.raw`7`], a: 0,
+  h: String.raw`Use the common denominator $2x$ and combine the fractions on the left.`,
+  e: String.raw`$\frac{4}{2x} + \frac{3}{2x} = \frac{7}{2x} = 7 \Rightarrow 7 = 14x \Rightarrow x = \frac{1}{2}$.`},
+ {q: String.raw`A sector of a circle has a central angle of $60^\circ$ and the circle has a radius of $6$. What is the area of this sector?`,
+  o: [String.raw`$2\pi$`, String.raw`$3\pi$`, String.raw`$6\pi$`, String.raw`$12\pi$`], a: 2,
+  h: String.raw`The sector is a fraction of the circle's area $\pi r^2$. What fraction of $360^\circ$ is $60^\circ$?`,
+  e: String.raw`Area $= \frac{60^\circ}{360^\circ} \times \pi (6)^2 = \frac{1}{6} \times 36\pi = 6\pi$.`}
+];
+</script>
+<!-- Shared quiz template. Usage: see CLAUDE.md and _quiz-template.qmd.
+     The post defines window.QUIZ = [{q, o:[4 options], a:index, h:hint, e:explanation}, ...]
+     before including this file. Write math as $...$ (escape dollar amounts as \$). -->
+<style>
+.qz-toggle{display:inline-flex;border:1px solid rgba(128,128,128,.5);border-radius:8px;overflow:hidden;margin:.5rem 0 1.2rem}
+.qz-toggle button{border:0;background:transparent;color:inherit;padding:.5rem 1rem;cursor:pointer;font:inherit}
+.qz-toggle button[aria-pressed="true"]{background:#0d6efd;color:#fff}
+.qz-head{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:baseline;justify-content:space-between;margin-bottom:.5rem}
+.qz-count{font-size:1.15rem;font-weight:700}
+.qz-stats{font-size:.95rem;opacity:.9}
+.qz-stats b{font-weight:700}
+.qz-bar{height:8px;border-radius:99px;background:rgba(128,128,128,.3);overflow:hidden;margin-bottom:.7rem}
+.qz-bar>div{height:100%;background:#22c55e;transition:width .25s}
+.qz-pills{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:1rem}
+.qz-pill{min-width:2rem;height:2rem;border-radius:50%;border:1px solid rgba(128,128,128,.6);background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:.85rem;padding:0}
+.qz-pill.cur{outline:2px solid #0d6efd;outline-offset:2px}
+.qz-pill.ok{background:rgba(25,135,84,.35);border-color:#198754}
+.qz-pill.bad{background:rgba(220,53,69,.35);border-color:#dc3545}
+.qz-card{border:1px solid rgba(128,128,128,.4);border-radius:12px;padding:1.1rem 1.3rem;margin:0 0 1rem}
+.qz-q{font-size:1.1rem;margin:.1rem 0 1rem}
+.qz-opts{display:grid;gap:.55rem}
+.qz-opt{width:100%;text-align:left;border:1px solid rgba(128,128,128,.5);background:transparent;color:inherit;border-radius:8px;padding:.6rem .85rem;cursor:pointer;font:inherit}
+.qz-opt:hover:not(:disabled){border-color:#0d6efd}
+.qz-opt:disabled{cursor:default}
+.qz-opt.ok{border-color:#198754;background:rgba(25,135,84,.18)}
+.qz-opt.bad{border-color:#dc3545;background:rgba(220,53,69,.18)}
+.qz-letter{font-weight:700;margin-right:.5rem}
+.qz-link{border:0;background:none;color:#0d6efd;cursor:pointer;padding:0;font:inherit;text-decoration:underline;margin-top:.7rem}
+.qz-hint,.qz-expl{margin-top:.7rem;padding:.6rem .8rem;border-left:4px solid #ffc107;background:rgba(255,193,7,.12);border-radius:4px}
+.qz-expl{border-left-color:#198754;background:rgba(25,135,84,.12)}
+.qz-nav{display:flex;justify-content:space-between;gap:.6rem}
+.qz-btn{border:1px solid #0d6efd;background:#0d6efd;color:#fff;border-radius:8px;padding:.5rem 1.1rem;cursor:pointer;font:inherit}
+.qz-btn.ghost{background:transparent;color:inherit;border-color:rgba(128,128,128,.6)}
+.qz-btn:disabled{opacity:.4;cursor:default}
+.qz-result{text-align:center;padding:1.2rem}
+.qz-result .big{font-size:2.2rem;font-weight:700}
+.qz-text ol{padding-left:1.3rem}
+.qz-text .opts{list-style:none;padding-left:.5rem}
+.qz-text .key li{margin-bottom:.6rem}
+[hidden]{display:none!important}
+</style>
+
+<div class="qz-toggle" aria-label="View">
+  <button type="button" id="qz-b-quiz" aria-pressed="true">Interactive quiz</button>
+  <button type="button" id="qz-b-text" aria-pressed="false">Text view</button>
+</div>
+<div id="qz-quiz"></div>
+<div id="qz-text" class="qz-text" hidden=""></div>
+
+<script>
+(function(){
+var Q = window.QUIZ || [], L = 'ABCDEFGH';
+var quiz = document.getElementById('qz-quiz'), text = document.getElementById('qz-text');
+var bQuiz = document.getElementById('qz-b-quiz'), bText = document.getElementById('qz-b-text');
+var answers = [], cur = 0, finished = false;
+
+/* $...$ -> \(...\) (a literal dollar is written \$), so it works with any MathJax setup */
+function fmt(s){
+  return String(s).replace(/\\\$/g, '\u0001').replace(/\$([^$]+)\$/g, '\\($1\\)').replace(/\u0001/g, '$');
+}
+function el(tag, cls, html){ var n = document.createElement(tag); if(cls) n.className = cls; if(html != null) n.innerHTML = html; return n; }
+
+/* load MathJax only if the page has not already */
+if (!window.MathJax && !document.querySelector('script[src*="mathjax" i]')) {
+  var s = document.createElement('script');
+  s.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js'; s.defer = true;
+  document.head.appendChild(s);
+}
+function typeset(node){
+  var t = 0;
+  (function go(){
+    if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([node]).catch(function(){});
+    else if (t++ < 60) setTimeout(go, 200);
+  })();
+}
+
+function nAnswered(){ return answers.filter(function(x){ return x != null; }).length; }
+function nCorrect(){ return answers.filter(function(x, i){ return x === Q[i].a; }).length; }
+
+function render(){
+  quiz.innerHTML = '';
+  if (finished) return renderResult();
+  var item = Q[cur], done = nAnswered(), left = Q.length - done;
+
+  var head = el('div', 'qz-head');
+  head.appendChild(el('span', 'qz-count', 'Question ' + (cur + 1) + ' of ' + Q.length));
+  head.appendChild(el('span', 'qz-stats',
+    'Answered: <b>' + done + '</b> · Left: <b>' + left + '</b>' + (done ? ' · Correct: <b>' + nCorrect() + '</b>' : '')));
+  quiz.appendChild(head);
+
+  var bar = el('div', 'qz-bar'); bar.appendChild(el('div')); bar.firstChild.style.width = (done / Q.length * 100) + '%';
+  quiz.appendChild(bar);
+
+  var pills = el('div', 'qz-pills');
+  Q.forEach(function(_, i){
+    var p = el('button', 'qz-pill' + (i === cur ? ' cur' : '') +
+      (answers[i] == null ? '' : (answers[i] === Q[i].a ? ' ok' : ' bad')), String(i + 1));
+    p.type = 'button'; p.title = 'Go to question ' + (i + 1);
+    p.onclick = function(){ cur = i; render(); };
+    pills.appendChild(p);
+  });
+  quiz.appendChild(pills);
+
+  var card = el('div', 'qz-card');
+  card.appendChild(el('div', 'qz-q', fmt(item.q)));
+  var list = el('div', 'qz-opts'), btns = [], fb = el('div');
+  function reveal(choice){
+    btns.forEach(function(b, k){
+      b.disabled = true;
+      if (k === item.a) b.classList.add('ok'); else if (k === choice) b.classList.add('bad');
+    });
+    fb.innerHTML = '';
+    fb.appendChild(el('div', 'qz-expl', '<strong>' +
+      (choice === item.a ? 'Correct!' : 'Not quite. The answer is ' + L[item.a] + '.') + '</strong> ' + fmt(item.e || '')));
+    typeset(fb);
+  }
+  item.o.forEach(function(o, k){
+    var b = el('button', 'qz-opt', '<span class="qz-letter">' + L[k] + ')</span>' + fmt(o));
+    b.type = 'button';
+    b.onclick = function(){ answers[cur] = k; render(); };
+    btns.push(b); list.appendChild(b);
+  });
+  card.appendChild(list);
+  if (item.h) {
+    var hb = el('button', 'qz-link', 'Show hint'); hb.type = 'button';
+    var hint = el('div', 'qz-hint', '<strong>Hint:</strong> ' + fmt(item.h)); hint.hidden = true;
+    hb.onclick = function(){ hint.hidden = !hint.hidden; hb.textContent = hint.hidden ? 'Show hint' : 'Hide hint'; };
+    card.appendChild(hb); card.appendChild(hint);
+  }
+  card.appendChild(fb);
+  quiz.appendChild(card);
+  if (answers[cur] != null) reveal(answers[cur]);
+
+  var nav = el('div', 'qz-nav');
+  var prev = el('button', 'qz-btn ghost', '← Previous'); prev.type = 'button'; prev.disabled = cur === 0;
+  prev.onclick = function(){ cur--; render(); };
+  var last = cur === Q.length - 1;
+  var next = el('button', 'qz-btn', last ? 'Finish' : (answers[cur] == null ? 'Skip →' : 'Next →')); next.type = 'button';
+  next.onclick = function(){ if (last) { finished = true; } else { cur++; } render(); };
+  nav.appendChild(prev); nav.appendChild(next);
+  quiz.appendChild(nav);
+  typeset(quiz);
+}
+
+function renderResult(){
+  var c = nCorrect(), d = nAnswered();
+  var box = el('div', 'qz-card qz-result');
+  box.appendChild(el('div', 'big', c + ' / ' + Q.length));
+  box.appendChild(el('p', null, 'Answered ' + d + ' of ' + Q.length + (d < Q.length ? ' (' + (Q.length - d) + ' skipped)' : '') + '.'));
+  var pills = el('div', 'qz-pills'); pills.style.justifyContent = 'center';
+  Q.forEach(function(_, i){
+    var p = el('button', 'qz-pill ' + (answers[i] == null ? '' : (answers[i] === Q[i].a ? 'ok' : 'bad')), String(i + 1));
+    p.type = 'button'; p.title = 'Review question ' + (i + 1);
+    p.onclick = function(){ finished = false; cur = i; render(); };
+    pills.appendChild(p);
+  });
+  box.appendChild(pills);
+  box.appendChild(el('p', null, 'Click a number to review that question.'));
+  var again = el('button', 'qz-btn', 'Retake quiz'); again.type = 'button';
+  again.onclick = function(){ answers = []; cur = 0; finished = false; render(); };
+  box.appendChild(again);
+  quiz.appendChild(box);
+}
+
+function buildText(){
+  var h = '<h2>Questions</h2><ol>';
+  Q.forEach(function(it){
+    h += '<li><p>' + fmt(it.q) + '</p><ul class="opts">';
+    it.o.forEach(function(o, k){ h += '<li>' + L[k] + ') ' + fmt(o) + '</li>'; });
+    h += '</ul>' + (it.h ? '<p><em>Hint:</em> ' + fmt(it.h) + '</p>' : '') + '</li>';
+  });
+  h += '</ol><h2>Answer key and explanations</h2><ol class="key">';
+  Q.forEach(function(it){ h += '<li><strong>' + L[it.a] + ')</strong> ' + fmt(it.o[it.a]) + '<br>' + fmt(it.e || '') + '</li>'; });
+  text.innerHTML = h + '</ol>';
+  typeset(text);
+}
+
+function show(view){
+  var isQuiz = view === 'quiz';
+  quiz.hidden = !isQuiz; text.hidden = isQuiz;
+  bQuiz.setAttribute('aria-pressed', isQuiz); bText.setAttribute('aria-pressed', !isQuiz);
+  history.replaceState(null, '', '#' + view);
+}
+bQuiz.onclick = function(){ show('quiz'); };
+bText.onclick = function(){ show('text'); };
+render(); buildText();
+show(location.hash === '#text' ? 'text' : 'quiz');
+})();
+</script>
+
+
+
+ ]]></description>
+  <category>SAT</category>
+  <category>Math</category>
+  <category>Practice</category>
+  <guid>https://www.statmania.info/sat/blog/posts/interactive-sat-quiz.html</guid>
+  <pubDate>Sat, 21 Nov 2026 18:00:00 GMT</pubDate>
+  <media:content url="https://www.statmania.info/sat/blog/img/interactive-sat-quiz.png" medium="image" type="image/png" height="76" width="144"/>
+</item>
+</channel>
+</rss>

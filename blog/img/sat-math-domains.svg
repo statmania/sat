@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" font-family="Segoe UI, Roboto, Arial, sans-serif">
+<title>The four SAT Math content domains</title>
+<desc>Four cards: Algebra with intersecting lines, Advanced Math with a parabola, Problem-Solving and Data Analysis with a bar chart, and Geometry and Trigonometry with a circle and right triangle.</desc>
+<rect width="1000" height="520" rx="18" fill="#0b1426"/>
+<text x="500" y="52" text-anchor="middle" font-size="28" font-weight="700" fill="#e8f1ff">The four SAT Math domains</text>
+<g font-size="19" fill="#e8f1ff" text-anchor="middle">
+<g transform="translate(40,90)"><rect width="210" height="370" rx="14" fill="#122443" stroke="#2f6fed"/>
+<g stroke-width="3" fill="none"><line x1="30" y1="190" x2="180" y2="60" stroke="#58a6ff"/><line x1="30" y1="80" x2="180" y2="190" stroke="#ffb454"/></g>
+<line x1="25" y1="200" x2="185" y2="200" stroke="#5b6f93"/><line x1="30" y1="45" x2="30" y2="205" stroke="#5b6f93"/>
+<circle cx="105" cy="127" r="6" fill="#fff"/>
+<text x="105" y="255" font-weight="700">Algebra</text><text x="105" y="285" font-size="15" fill="#9fb3d6">Linear equations</text><text x="105" y="308" font-size="15" fill="#9fb3d6">and systems</text></g>
+<g transform="translate(270,90)"><rect width="210" height="370" rx="14" fill="#122443" stroke="#8b5cf6"/>
+<path d="M40 60 Q105 280 170 60" stroke="#c4a8ff" stroke-width="3" fill="none"/>
+<line x1="25" y1="200" x2="185" y2="200" stroke="#5b6f93"/><circle cx="105" cy="170" r="6" fill="#fff"/>
+<text x="105" y="255" font-weight="700">Advanced Math</text><text x="105" y="285" font-size="15" fill="#9fb3d6">Quadratics and</text><text x="105" y="308" font-size="15" fill="#9fb3d6">nonlinear functions</text></g>
+<g transform="translate(500,90)"><rect width="210" height="370" rx="14" fill="#122443" stroke="#22c55e"/>
+<rect x="40" y="130" width="28" height="70" fill="#4ade80"/><rect x="82" y="90" width="28" height="110" fill="#4ade80"/><rect x="124" y="60" width="28" height="140" fill="#4ade80"/>
+<line x1="28" y1="200" x2="182" y2="200" stroke="#5b6f93"/>
+<text x="105" y="255" font-weight="700">Data Analysis</text><text x="105" y="285" font-size="15" fill="#9fb3d6">Percentages, ratios,</text><text x="105" y="308" font-size="15" fill="#9fb3d6">statistics</text></g>
+<g transform="translate(730,90)"><rect width="210" height="370" rx="14" fill="#122443" stroke="#f59e0b"/>
+<circle cx="80" cy="125" r="55" fill="none" stroke="#fbbf24" stroke-width="3"/>
+<polygon points="115,195 175,195 175,95" fill="none" stroke="#fde68a" stroke-width="3"/>
+<text x="105" y="255" font-weight="700">Geometry</text><text x="105" y="285" font-size="15" fill="#9fb3d6">Circles, triangles</text><text x="105" y="308" font-size="15" fill="#9fb3d6">and trigonometry</text></g>
+</g>
+<text x="500" y="495" text-anchor="middle" font-size="15" fill="#9fb3d6">Stat Mania · SAT Prep</text>
+</svg>

@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "posts/SAT-sample-questions.html",
+    "href": "posts/SAT-sample-questions.html",
+    "title": "SAT Math Sample Questions: One from Each Domain",
+    "section": "",
+    "text": "The SAT Math section is built around four content domains. Below is one representative question from each, with a full worked solution. Try each question first, then open the solution to check your work."
+  },
+  {
+    "objectID": "posts/SAT-sample-questions.html#algebra-systems-of-linear-equations",
+    "href": "posts/SAT-sample-questions.html#algebra-systems-of-linear-equations",
+    "title": "SAT Math Sample Questions: One from Each Domain",
+    "section": "1. Algebra: systems of linear equations",
+    "text": "1. Algebra: systems of linear equations\nQuestion. Consider the system\n\\[\n2s - \\tfrac{1}{3}t = 10, \\qquad 5s = t + 12 - s .\n\\]\nWhich of the following is true about the system?\n\n\nThere are infinitely many solutions.\n\n\nSolving for \\(s\\) gives \\(s = 5\\).\n\n\nSolving for \\(t\\) gives \\(t = 6\\).\n\n\nThere are no solutions.\n\n\n\n\n\n\n\n\nTipSolution\n\n\n\n\n\n\nMultiply the first equation by \\(3\\) to clear the fraction: \\[6s - t = 30.\\]\nMove the variables in the second equation to the left side: \\[5s + s - t = 12 \\implies 6s - t = 12.\\]\nThe same expression, \\(6s - t\\), cannot equal both \\(30\\) and \\(12\\). Written as \\(t = 6s - 30\\) and \\(t = 6s - 12\\), the equations are two lines with the same slope (\\(6\\)) and different intercepts, so they are parallel and never meet.\n\nCorrect answer: D."
+  },
+  {
+    "objectID": "posts/SAT-sample-questions.html#advanced-math-quadratics",
+    "href": "posts/SAT-sample-questions.html#advanced-math-quadratics",
+    "title": "SAT Math Sample Questions: One from Each Domain",
+    "section": "2. Advanced Math: quadratics",
+    "text": "2. Advanced Math: quadratics\nQuestion. The function \\(f\\) is defined by\n\\[f(x) = 2(x - 1)^2 - 18.\\]\nWhat is the positive \\(x\\)-intercept of the graph of \\(y = f(x)\\) in the \\(xy\\)-plane?\n\n\n\\(1\\)\n\n\n\\(3\\)\n\n\n\\(4\\)\n\n\n\\(7\\)\n\n\n\n\n\n\n\n\nTipSolution\n\n\n\n\n\n\nThe \\(x\\)-intercepts occur where \\(f(x) = 0\\): \\[2(x - 1)^2 - 18 = 0.\\]\nAdd \\(18\\) to both sides and divide by \\(2\\): \\[(x - 1)^2 = 9.\\]\nTake the square root of both sides, keeping both signs: \\[x - 1 = \\pm 3.\\]\nSolve for \\(x\\): \\(x = 4\\) or \\(x = -2\\). Only \\(x = 4\\) is positive.\n\nChoice B (\\(3\\)) is the trap of forgetting to add back the \\(1\\).\nCorrect answer: C."
+  },
+  {
+    "objectID": "posts/SAT-sample-questions.html#problem-solving-and-data-analysis-percentages",
+    "href": "posts/SAT-sample-questions.html#problem-solving-and-data-analysis-percentages",
+    "title": "SAT Math Sample Questions: One from Each Domain",
+    "section": "3. Problem-Solving and Data Analysis: percentages",
+    "text": "3. Problem-Solving and Data Analysis: percentages\nQuestion. A laptop is on sale for \\(20\\%\\) off its original price. After the discount, a \\(10\\%\\) sales tax is added to the discounted price. The customer pays $792 in total. What was the original price?\n\n\n$880\n\n\n$900\n\n\n$950\n\n\n$990\n\n\n\n\n\n\n\n\nTipSolution\n\n\n\n\n\n\nLet \\(P\\) be the original price. A \\(20\\%\\) discount means the customer pays \\(80\\%\\) of it, or \\(0.80P\\).\nA \\(10\\%\\) tax multiplies that by \\(1.10\\): \\[\\text{final price} = 1.10 \\times 0.80P = 0.88P.\\]\nSet this equal to \\(792\\) and solve: \\[0.88P = 792 \\implies P = \\frac{792}{0.88} = 900.\\]\n\nNotice that \\(20\\%\\) off followed by \\(10\\%\\) tax is not the same as \\(10\\%\\) off. The two changes apply to different amounts, so you multiply the factors instead of adding the percentages.\nCorrect answer: B."
+  },
+  {
+    "objectID": "posts/SAT-sample-questions.html#geometry-and-trigonometry-circles",
+    "href": "posts/SAT-sample-questions.html#geometry-and-trigonometry-circles",
+    "title": "SAT Math Sample Questions: One from Each Domain",
+    "section": "4. Geometry and Trigonometry: circles",
+    "text": "4. Geometry and Trigonometry: circles\nQuestion. In the \\(xy\\)-plane, a circle has center \\((3, -2)\\) and passes through the point \\((6, 2)\\). What is the area of the circle?\n\n\n\\(5\\pi\\)\n\n\n\\(10\\pi\\)\n\n\n\\(25\\pi\\)\n\n\n\\(50\\pi\\)\n\n\n\n\n\n\n\n\nTipSolution\n\n\n\n\n\n\nThe distance from the center to a point on the circle is the radius. Use the distance formula (or the Pythagorean theorem): \\[r = \\sqrt{(6 - 3)^2 + (2 - (-2))^2} = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5.\\]\nSubstitute \\(r = 5\\) into \\(A = \\pi r^2\\): \\[A = \\pi (5)^2 = 25\\pi.\\]\n\nChoice A (\\(5\\pi\\)) comes from using the radius as if it were the area’s coefficient, and D (\\(50\\pi\\)) from doubling the squared radius.\nCorrect answer: C."
+  },
+  {
+    "objectID": "posts/SAT-sample-questions.html#how-to-use-these-questions",
+    "href": "posts/SAT-sample-questions.html#how-to-use-these-questions",
+    "title": "SAT Math Sample Questions: One from Each Domain",
+    "section": "How to use these questions",
+    "text": "How to use these questions\n\nTime yourself: aim for about 1 to 1.5 minutes per question.\nIf you got one wrong, write down why before moving on.\nLook for the same pattern in the next practice set."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About SAT Prep by Stat Mania",
+    "section": "",
+    "text": "SAT Prep is a blog from Stat Mania for students preparing for the SAT: short posts that explain one idea or one question type at a time."
+  },
+  {
+    "objectID": "about.html#what-we-write-about",
+    "href": "about.html#what-we-write-about",
+    "title": "About SAT Prep by Stat Mania",
+    "section": "What we write about",
+    "text": "What we write about\n\nMath: algebra, advanced math, problem solving and data analysis, geometry and trigonometry.\nReading and Writing: vocabulary in context, grammar and boundaries, evidence and inference.\nStrategy: pacing, the Digital SAT format, and how to review mistakes.\n\nBrowse by tag or category, or follow the RSS feed."
+  },
+  {
+    "objectID": "authors/stat-mania.html",
+    "href": "authors/stat-mania.html",
+    "title": "Stat Mania",
+    "section": "",
+    "text": "Stat Mania is a free site for learning statistics and the computing that goes with it. This blog collects SAT preparation notes and practice.\nWebsite"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "SAT Prep by Stat Mania",
+    "section": "",
+    "text": "SAT Prep by Stat Mania: practice, strategy and worked examples\n\n\n\n\n\n\nadvanced-mathalgebradata-analysisgeometrysatmore ›\n\n\nSAT Prep by Stat Mania: strategy, practice and worked examples for Math and Reading & Writing.2 posts7 topicsupdated Nov 2026RSS\n\n\n  \n\n\n\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nSAT Math Sample Questions: One from Each Domain\n\n4 min\n\n\nSAT\n\nMath\n\nPractice\n\n\n\nFour SAT Math sample questions, one from each content domain, with step-by-step solutions to give you an idea of what to expect.\n\n\n\nStat Mania\n\n\nNov 22, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nSAT Math Practice Quiz: Medium Difficulty (Interactive)\n\n5 min\n\n\nSAT\n\nMath\n\nPractice\n\n\n\nA 10-question SAT Math practice quiz with hints and explanations. Take it interactively or switch to the plain text view.\n\n\n\nStat Mania\n\n\nNov 22, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/interactive-sat-quiz.html",
+    "href": "posts/interactive-sat-quiz.html",
+    "title": "SAT Math Practice Quiz: Medium Difficulty (Interactive)",
+    "section": "",
+    "text": "Ten medium-difficulty SAT Math questions covering Algebra, Advanced Math, Problem-Solving and Data Analysis, and Geometry and Trigonometry. Use Interactive quiz to answer one question at a time with instant feedback, or Text view to read everything, with the answer key, on one page.\n\n\n\nAn interactive question with instant feedback and a running score.\n\n\n\n\n\n\n\n  Interactive quiz\n  Text view"
+  }
+]

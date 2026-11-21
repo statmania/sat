@@ -1,0 +1,14 @@
+---
+title: "About SAT Prep by Stat Mania"
+description: "SAT Prep is a Stat Mania blog with strategies, worked examples and practice for the SAT."
+---
+
+**SAT Prep** is a blog from [Stat Mania](https://www.statmania.info) for students preparing for the SAT: short posts that explain one idea or one question type at a time.
+
+## What we write about
+
+- **Math:** algebra, advanced math, problem solving and data analysis, geometry and trigonometry.
+- **Reading and Writing:** vocabulary in context, grammar and boundaries, evidence and inference.
+- **Strategy:** pacing, the Digital SAT format, and how to review mistakes.
+
+Browse by [tag](tags.html) or [category](categories.html), or follow the [RSS feed](index.xml).
