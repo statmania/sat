@@ -20,6 +20,7 @@ website:
     tracking-id: "G-BEELJ2ZRED"
   navbar:
     background: light
+    title: "SAT Prep"
     logo: blog/logo.svg
     logo-alt: "Stat Mania logo."
     left:
@@ -49,7 +50,7 @@ format:
     theme:
       light: cosmo
       dark: [cosmo, theme-dark.scss]
-    css: [blogkit-styles.css]
+    css: [blogkit-styles.css, site-nav.css]
     page-layout: custom
     toc: false
     include-after-body: [theme-toggle.html, auth-include.html]

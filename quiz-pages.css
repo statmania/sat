@@ -1,0 +1,3 @@
+/* Quiz and mock pages should not look like blog posts: no author/date block. The description is shown by the page intro. */
+#title-block-header .quarto-title-meta,
+#title-block-header .description{display:none!important}

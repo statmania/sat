@@ -80,16 +80,24 @@ function paintNav() {
     host.insertBefore(box, host.firstChild);
   }
   box.textContent = "";
+  // menu entry for small screens (the navbar link is hidden there); see site-nav.css
+  document.querySelectorAll(".sat-nav-progress").forEach(n => n.remove());
+  const menu = $("#navbarCollapse ul.navbar-nav");
+  if (user && menu) {
+    const li = el("li", "nav-item sat-nav-progress"), a = el("a", "nav-link"); a.href = BASE + "account.html";
+    a.appendChild(el("span", "menu-text", "My progress")); li.appendChild(a); menu.appendChild(li);
+  }
   if (!user) {
     const b = el("button", "sat-auth-btn"); b.type = "button"; b.onclick = signIn;
-    b.innerHTML = '<i class="fa-brands fa-google" aria-hidden="true"></i> ';
-    b.appendChild(document.createTextNode("Sign in"));
+    b.innerHTML = '<i class="fa-brands fa-google" aria-hidden="true"></i> <span class="sat-lbl">Sign in</span>';
+    b.title = b.ariaLabel = "Sign in with Google";
     box.appendChild(b);
   } else {
     const a = el("a", "sat-auth-link", "My progress"); a.href = BASE + "account.html";
     const name = (user.user_metadata && (user.user_metadata.full_name || user.user_metadata.name)) || user.email || "";
-    const b = el("button", "sat-auth-btn", "Sign out"); b.type = "button"; b.onclick = signOut;
-    b.title = name ? "Signed in as " + name : "";
+    const b = el("button", "sat-auth-btn"); b.type = "button"; b.onclick = signOut;
+    b.innerHTML = '<i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> <span class="sat-lbl">Sign out</span>';
+    b.title = b.ariaLabel = name ? "Sign out (signed in as " + name + ")" : "Sign out";
     box.appendChild(a); box.appendChild(b);
   }
 }

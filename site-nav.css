@@ -1,0 +1,28 @@
+/* Navbar brand on two lines: "SAT Prep" with "by Stat Mania" underneath. */
+#quarto-header .navbar-title{display:flex;flex-direction:column;line-height:1.05;font-weight:700}
+#quarto-header .navbar-title::after{content:"by Stat Mania";font-size:.66rem;font-weight:400;opacity:.75;letter-spacing:.02em}
+
+/* Small screens: one tidy row  [logo + SAT Prep / by Stat Mania] ........ [search] [Sign in] [theme] [menu] */
+@media (max-width: 991.98px){
+  #quarto-header .navbar-container{display:flex;flex-wrap:wrap;align-items:center;gap:.15rem .3rem;padding:.3rem .6rem}
+  #quarto-header .navbar-brand-container{order:1;margin:0 auto 0 0!important;flex:0 1 auto;min-width:0;display:flex;align-items:center}
+  #quarto-header .navbar-brand-container .navbar-brand{margin-right:.4rem}
+  #quarto-header .navbar-logo{height:32px!important}
+  #quarto-header .navbar-brand-logo{margin-right:.3rem!important}
+  #quarto-header .navbar-brand-container .navbar-brand{margin-right:0!important}
+  #quarto-header .navbar-title{font-size:1.05rem}
+  #quarto-header #quarto-search{order:2;flex:none;margin:0}
+  #quarto-header .quarto-navbar-tools{order:3;flex:none;margin:0;display:flex;align-items:center}
+  #quarto-header .navbar-toggler{order:4;flex:none;margin:0;padding:.25rem .4rem}
+  #quarto-header .navbar-collapse{order:10;flex:1 0 100%;padding:.3rem 0 .5rem}
+  #quarto-header #quarto-search .aa-DetachedSearchButton,#quarto-header #quarto-search button{padding-left:.3rem;padding-right:.3rem;min-width:0}
+  #quarto-header .sat-auth{margin-right:0}
+  #quarto-header .sat-auth-btn{padding:.2rem .5rem}
+  #quarto-header .sat-theme-btn{padding:.25rem .35rem}
+  #quarto-header .navbar-toggler{padding:.2rem .3rem}
+  .sat-auth-link{display:none}
+}
+@media (min-width: 992px){ .sat-nav-progress{display:none} }
+
+/* very narrow phones: icon-only sign in / out buttons */
+@media (max-width: 379px){ .sat-auth-btn .sat-lbl{display:none} }
