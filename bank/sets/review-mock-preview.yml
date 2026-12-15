@@ -1,0 +1,14 @@
+# Preview of the mock-test interface using a few existing questions (including grid-in). Not published: output goes to _review/.
+id: review-mock-preview
+kind: mock
+drafts: true
+types: [mcq, grid-in]
+title: "Mock interface preview"
+date: "2026-12-15"
+description: "Preview of the timed mock test interface."
+time_limit_min: [35, 35]
+modules:
+  - name: Module 1
+    ids: [alg-0001, alg-0009, adv-0001, adv-0009, psd-0001, geo-0001]
+  - name: Module 2
+    ids: [alg-0006, adv-0004, psd-0006, geo-0007, geo-0004]

@@ -1,0 +1,435 @@
+```{=html}
+<!-- Shared quiz template. Usage: see CLAUDE.md and _quiz-template.qmd.
+     Before including this file the page defines:
+       window.QUIZ = [{id, q, o:[options], a:index, h:hint, e:explanation,
+                       t:'grid' (student-produced response: no o, a is an array of accepted answers),
+                       d:'Domain name' (for the score breakdown), m:module number (mock only)}, ...]
+       window.QUIZ_ID = 'set-id'                                  (optional)
+       window.QUIZ_CONFIG = {mode:'mock', modules:[{name, minutes}, ...]}   (optional; mock mode = timed modules, no feedback until the end)
+       window.QUIZ_ON_FINISH = function(result){...}              (optional hook, e.g. to save progress)
+     Write math as $...$ (escape dollar amounts as \$). -->
+<style>
+.qz-toggle{display:inline-flex;border:1px solid rgba(128,128,128,.5);border-radius:8px;overflow:hidden;margin:.5rem 0 1.2rem}
+.qz-toggle button{border:0;background:transparent;color:inherit;padding:.5rem 1rem;cursor:pointer;font:inherit}
+.qz-toggle button[aria-pressed="true"]{background:#0d6efd;color:#fff}
+.qz-head{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:baseline;justify-content:space-between;margin-bottom:.5rem}
+.qz-count{font-size:1.15rem;font-weight:700}
+.qz-stats{font-size:.95rem;opacity:.9}
+.qz-stats b{font-weight:700}
+.qz-bar{height:8px;border-radius:99px;background:rgba(128,128,128,.3);overflow:hidden;margin-bottom:.7rem}
+.qz-bar>div{height:100%;background:#22c55e;transition:width .25s}
+.qz-pills{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:1rem}
+.qz-pill{min-width:2rem;height:2rem;border-radius:50%;border:1px solid rgba(128,128,128,.6);background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:.85rem;padding:0}
+.qz-pill.cur{outline:2px solid #0d6efd;outline-offset:2px}
+.qz-pill.ok{background:rgba(25,135,84,.35);border-color:#198754}
+.qz-pill.bad{background:rgba(220,53,69,.35);border-color:#dc3545}
+.qz-card{border:1px solid rgba(128,128,128,.4);border-radius:12px;padding:1.1rem 1.3rem;margin:0 0 1rem}
+.qz-q{font-size:1.1rem;margin:.1rem 0 1rem}
+.qz-q table{border-collapse:collapse;margin:.7rem 0}.qz-q th,.qz-q td{border:1px solid #8888;padding:.25rem .7rem;text-align:center}
+.qz-opts{display:grid;gap:.55rem}
+.qz-opt{width:100%;text-align:left;border:1px solid rgba(128,128,128,.5);background:transparent;color:inherit;border-radius:8px;padding:.6rem .85rem;cursor:pointer;font:inherit}
+.qz-opt:hover:not(:disabled){border-color:#0d6efd}
+.qz-opt:disabled{cursor:default}
+.qz-opt.ok{border-color:#198754;background:rgba(25,135,84,.18)}
+.qz-opt.bad{border-color:#dc3545;background:rgba(220,53,69,.18)}
+.qz-letter{font-weight:700;margin-right:.5rem}
+.qz-link{border:0;background:none;color:#0d6efd;cursor:pointer;padding:0;font:inherit;text-decoration:underline;margin-top:.7rem}
+.qz-hint,.qz-expl{margin-top:.7rem;padding:.6rem .8rem;border-left:4px solid #ffc107;background:rgba(255,193,7,.12);border-radius:4px}
+.qz-expl{border-left-color:#198754;background:rgba(25,135,84,.12)}
+.qz-nav{display:flex;justify-content:space-between;gap:.6rem}
+.qz-btn{border:1px solid #0d6efd;background:#0d6efd;color:#fff;border-radius:8px;padding:.5rem 1.1rem;cursor:pointer;font:inherit}
+.qz-btn.ghost{background:transparent;color:inherit;border-color:rgba(128,128,128,.6)}
+.qz-btn:disabled{opacity:.4;cursor:default}
+.qz-result{text-align:center;padding:1.2rem}
+.qz-result .big{font-size:2.2rem;font-weight:700}
+.qz-text ol{padding-left:1.3rem}
+.qz-text .opts{list-style:none;padding-left:.5rem}
+.qz-text .key li{margin-bottom:.6rem}
+.qz-pill{position:relative}
+.qz-pill.ans{background:rgba(13,110,253,.25);border-color:#0d6efd}
+.qz-pill.flag::after{content:"\2691";position:absolute;top:-.5rem;right:-.25rem;font-size:.75rem;color:#dc3545}
+.qz-opt.sel{border-color:#0d6efd;background:rgba(13,110,253,.16)}
+.qz-grid{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.qz-input{font:inherit;font-size:1.15rem;width:9rem;padding:.45rem .7rem;border:1px solid rgba(128,128,128,.6);border-radius:8px;background:transparent;color:inherit}
+.qz-input:disabled{opacity:.8}
+.qz-input.ok{border-color:#198754;background:rgba(25,135,84,.18)}
+.qz-input.bad{border-color:#dc3545;background:rgba(220,53,69,.18)}
+.qz-hintline{font-size:.85rem;opacity:.75;margin-top:.4rem}
+.qz-timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem}
+.qz-timer.warn{color:#dc3545}
+.qz-flagbtn{border:1px solid rgba(128,128,128,.6);background:transparent;color:inherit;border-radius:8px;padding:.3rem .8rem;cursor:pointer;font:inherit;font-size:.9rem;margin-top:.8rem}
+.qz-flagbtn[aria-pressed="true"]{border-color:#dc3545;background:rgba(220,53,69,.15)}
+.qz-dom{border-collapse:collapse;margin:.8rem auto;min-width:min(100%,28rem);text-align:left}
+.qz-dom th,.qz-dom td{padding:.3rem .7rem;border-bottom:1px solid rgba(128,128,128,.35)}
+.qz-dom td.n{text-align:right;white-space:nowrap}
+.qz-dom .mini{display:inline-block;height:6px;border-radius:99px;background:#22c55e;vertical-align:middle}
+.qz-note{font-size:.9rem;opacity:.8}
+.qz-center{text-align:center}
+.qz-text h3{margin-top:1.4rem}
+[hidden]{display:none!important}
+</style>
+
+<div class="qz-toggle" role="group" aria-label="View">
+  <button type="button" id="qz-b-quiz" aria-pressed="true">Interactive quiz</button>
+  <button type="button" id="qz-b-text" aria-pressed="false">Text view</button>
+</div>
+<div id="qz-quiz"></div>
+<div id="qz-text" class="qz-text" hidden></div>
+
+<script>
+(function(){
+var Q = window.QUIZ || [], CFG = window.QUIZ_CONFIG || {}, L = 'ABCDEFGH';
+var MOCK = CFG.mode === 'mock';
+var MODS = MOCK ? (CFG.modules && CFG.modules.length ? CFG.modules : [{name: 'Test', minutes: 35}]) : [];
+var quiz = document.getElementById('qz-quiz'), text = document.getElementById('qz-text');
+var bQuiz = document.getElementById('qz-b-quiz'), bText = document.getElementById('qz-b-text');
+var answers, flags, cur, finished, phase, mod, deadline, timer, started, showTimer = true, reviewIdx = 0, reported;
+
+/* $...$ -> \(...\) (a literal dollar is written \$), so it works with any MathJax setup */
+function fmt(s){
+  return String(s).replace(/\\\$/g, '\u0001').replace(/\$([^$]+)\$/g, '\\($1\\)').replace(/\u0001/g, '$');
+}
+function el(tag, cls, html){ var n = document.createElement(tag); if(cls) n.className = cls; if(html != null) n.innerHTML = html; return n; }
+function btn(cls, label, fn){ var b = el('button', cls, label); b.type = 'button'; if (fn) b.onclick = fn; return b; }
+
+/* load MathJax only if the page has not already */
+if (!window.MathJax && !document.querySelector('script[src*="mathjax" i]')) {
+  var s = document.createElement('script');
+  s.src = 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js'; s.defer = true;
+  document.head.appendChild(s);
+}
+function typeset(node){
+  var t = 0;
+  (function go(){
+    if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([node]).catch(function(){});
+    else if (t++ < 60) setTimeout(go, 200);
+  })();
+}
+
+/* ---------- answers ---------- */
+function isGrid(it){ return it.t === 'grid'; }
+function toNum(v){
+  v = String(v).trim().replace(/−/g, '-').replace(/\s+/g, '');
+  var m = v.match(/^(-?(?:\d+\.?\d*|\.\d+))\/(-?(?:\d+\.?\d*|\.\d+))$/);
+  if (m) { var d = parseFloat(m[2]); return d === 0 ? NaN : parseFloat(m[1]) / d; }
+  return /^-?(\d+\.?\d*|\.\d+)$/.test(v) ? parseFloat(v) : NaN;
+}
+function gridOk(given, acc){
+  var g = toNum(given); if (isNaN(g)) return false;
+  return acc.some(function(x){ var n = toNum(x); return !isNaN(n) && Math.abs(n - g) < 1e-9; });
+}
+function has(i){ return answers[i] != null && answers[i] !== ''; }
+function ok(i){ return has(i) && (isGrid(Q[i]) ? gridOk(answers[i], Q[i].a) : answers[i] === Q[i].a); }
+function ansText(it){ return isGrid(it) ? it.a.join(' or ') : L[it.a] + ') ' + fmt(it.o[it.a]); }
+function modOf(i){ return (Q[i].m || 1) - 1; }
+function range(m){ var r = []; Q.forEach(function(_, i){ if (!MOCK || modOf(i) === m) r.push(i); }); return r; }
+function count(r, f){ return r.filter(f).length; }
+function idx(){ return Q.map(function(_, i){ return i; }); }
+
+function reset(){
+  answers = []; flags = []; cur = 0; finished = false; mod = 0; reported = false;
+  phase = MOCK ? 'intro' : 'test'; started = Date.now();
+  clearInterval(timer);
+}
+
+/* ---------- timer (mock) ---------- */
+function fmtTime(sec){ var m = Math.floor(sec / 60), s = sec % 60; return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s; }
+function tick(){
+  var left = Math.max(0, Math.round((deadline - Date.now()) / 1000));
+  var t = document.getElementById('qz-timer');
+  if (t) { t.textContent = showTimer ? '⏱ ' + fmtTime(left) : '⏱ --:--'; t.classList.toggle('warn', left <= 300); }
+  if (left <= 0 && (phase === 'test' || phase === 'submit')) submitModule(true);
+}
+function startModule(m){
+  mod = m; cur = range(m)[0]; phase = 'test';
+  if (m === 0) started = Date.now();
+  deadline = Date.now() + MODS[m].minutes * 60000;
+  clearInterval(timer); timer = setInterval(tick, 500);
+  render();
+}
+var timeUp = false;
+function submitModule(auto){
+  clearInterval(timer); timeUp = !!auto;
+  if (mod + 1 < MODS.length) phase = 'break'; else { phase = 'result'; report(); }
+  render();
+}
+function report(){
+  if (reported) return; reported = true;
+  if (typeof window.QUIZ_ON_FINISH !== 'function') return;
+  try {
+    window.QUIZ_ON_FINISH({
+      quizId: window.QUIZ_ID || null, mode: MOCK ? 'mock' : 'quiz', startedAt: started,
+      seconds: Math.round((Date.now() - started) / 1000),
+      items: Q.map(function(it, i){
+        return {id: it.id || null, module: it.m || 1, answer: has(i) ? answers[i] : null, correct: ok(i), flagged: !!flags[i]};
+      })
+    });
+  } catch (e) {}
+}
+
+/* ---------- shared pieces ---------- */
+function pills(r, cls, onclick, titlePrefix){
+  var box = el('div', 'qz-pills');
+  r.forEach(function(i, k){
+    var p = btn('qz-pill ' + cls(i), String(k + 1), function(){ onclick(i); });
+    p.title = titlePrefix + ' ' + (k + 1);
+    box.appendChild(p);
+  });
+  return box;
+}
+function optionsFor(card, i, st){
+  /* st: {locked, chosen, onPick(k|value), showKey} */
+  var item = Q[i];
+  if (isGrid(item)) {
+    var row = el('div', 'qz-grid'), inp = el('input', 'qz-input');
+    inp.type = 'text'; inp.autocomplete = 'off'; inp.maxLength = 12; inp.setAttribute('inputmode', 'text');
+    inp.placeholder = 'Your answer'; inp.setAttribute('aria-label', 'Your answer');
+    if (has(i)) inp.value = answers[i];
+    inp.disabled = !!st.locked;
+    if (st.showKey && has(i)) inp.classList.add(ok(i) ? 'ok' : 'bad');
+    row.appendChild(inp);
+    if (st.onCheck) {
+      var c = btn('qz-btn', 'Check answer', function(){ st.onCheck(inp.value.trim()); });
+      c.disabled = !!st.locked || !inp.value.trim();
+      inp.oninput = function(){ c.disabled = !inp.value.trim(); };
+      inp.onkeydown = function(e){ if (e.key === 'Enter' && inp.value.trim()) st.onCheck(inp.value.trim()); };
+      row.appendChild(c);
+    } else {
+      inp.oninput = function(){ st.onType(inp.value.trim()); };
+    }
+    card.appendChild(row);
+    card.appendChild(el('div', 'qz-hintline', 'Type a number, a fraction like 3/4, or a decimal like 0.75.'));
+    return;
+  }
+  var list = el('div', 'qz-opts');
+  item.o.forEach(function(o, k){
+    var cls = 'qz-opt';
+    if (st.showKey) { if (k === item.a) cls += ' ok'; else if (k === answers[i]) cls += ' bad'; }
+    else if (k === answers[i]) cls += ' sel';
+    var b = btn(cls, '<span class="qz-letter">' + L[k] + ')</span>' + fmt(o), function(){ st.onPick(k); });
+    b.disabled = !!st.locked;
+    list.appendChild(b);
+  });
+  card.appendChild(list);
+}
+function explanation(i){
+  var it = Q[i], good = ok(i);
+  return el('div', 'qz-expl', '<strong>' + (good ? 'Correct!' : (has(i) ? 'Not quite.' : 'Not answered.') +
+    ' The answer is ' + ansText(it) + '.') + '</strong> ' + fmt(it.e || ''));
+}
+
+/* ---------- practice quiz ---------- */
+function renderPractice(){
+  var r = range(0), item = Q[cur], done = count(r, has), good = count(r, ok);
+  var head = el('div', 'qz-head');
+  head.appendChild(el('span', 'qz-count', 'Question ' + (cur + 1) + ' of ' + Q.length));
+  head.appendChild(el('span', 'qz-stats', 'Answered: <b>' + done + '</b> · Left: <b>' + (Q.length - done) + '</b>' + (done ? ' · Correct: <b>' + good + '</b>' : '')));
+  quiz.appendChild(head);
+  var bar = el('div', 'qz-bar'); bar.appendChild(el('div')); bar.firstChild.style.width = (done / Q.length * 100) + '%';
+  quiz.appendChild(bar);
+  quiz.appendChild(pills(r, function(i){ return (i === cur ? 'cur ' : '') + (has(i) ? (ok(i) ? 'ok' : 'bad') : ''); },
+    function(i){ cur = i; render(); }, 'Go to question'));
+
+  var card = el('div', 'qz-card'), answered = has(cur);
+  card.appendChild(el('div', 'qz-q', fmt(item.q)));
+  optionsFor(card, cur, {
+    locked: answered, showKey: answered,
+    onPick: function(k){ answers[cur] = k; render(); },
+    onCheck: function(v){ answers[cur] = v; render(); }
+  });
+  if (item.h) {
+    var hb = btn('qz-link', 'Show hint'), hint = el('div', 'qz-hint', '<strong>Hint:</strong> ' + fmt(item.h)); hint.hidden = true;
+    hb.onclick = function(){ hint.hidden = !hint.hidden; hb.textContent = hint.hidden ? 'Show hint' : 'Hide hint'; };
+    card.appendChild(hb); card.appendChild(hint);
+  }
+  if (answered) card.appendChild(explanation(cur));
+  quiz.appendChild(card);
+
+  var nav = el('div', 'qz-nav'), last = cur === Q.length - 1;
+  var prev = btn('qz-btn ghost', '← Previous', function(){ cur--; render(); }); prev.disabled = cur === 0;
+  var next = btn('qz-btn', last ? 'Finish' : (answered ? 'Next →' : 'Skip →'), function(){
+    if (last) { finished = true; report(); } else cur++;
+    render();
+  });
+  nav.appendChild(prev); nav.appendChild(next);
+  quiz.appendChild(nav);
+}
+
+/* ---------- mock test ---------- */
+function renderIntro(){
+  var box = el('div', 'qz-card qz-center');
+  var total = MODS.reduce(function(a, m){ return a + m.minutes; }, 0);
+  box.appendChild(el('h3', null, 'Ready to start?'));
+  box.appendChild(el('p', null, 'This test has <b>' + MODS.length + ' module' + (MODS.length > 1 ? 's' : '') + '</b>, <b>' + Q.length + ' questions</b> and <b>' + total + ' minutes</b> in total.'));
+  var ul = el('ul'); ul.style.display = 'inline-block'; ul.style.textAlign = 'left';
+  MODS.forEach(function(m, k){ ul.appendChild(el('li', null, m.name + ': ' + range(k).length + ' questions, ' + m.minutes + ' minutes')); });
+  box.appendChild(ul);
+  box.appendChild(el('p', 'qz-note', 'The timer starts when you press Start. You can change answers and mark questions for review inside a module, but once you submit a module you cannot go back to it. Answers and explanations appear at the end.'));
+  box.appendChild(btn('qz-btn', 'Start ' + MODS[0].name, function(){ startModule(0); }));
+  quiz.appendChild(box);
+}
+function paintPills(r){
+  var nodes = quiz.querySelectorAll('.qz-pills .qz-pill');
+  r.forEach(function(i, k){
+    var p = nodes[k]; if (!p) return;
+    p.className = 'qz-pill' + (i === cur ? ' cur' : '') + (has(i) ? ' ans' : '') + (flags[i] ? ' flag' : '');
+  });
+}
+function renderTest(){
+  var r = range(mod), item = Q[cur], pos = r.indexOf(cur);
+  var head = el('div', 'qz-head');
+  head.appendChild(el('span', 'qz-count', MODS[mod].name + ' · Question ' + (pos + 1) + ' of ' + r.length));
+  var right = el('span', 'qz-stats');
+  var t = el('span', 'qz-timer'); t.id = 'qz-timer';
+  right.appendChild(t);
+  var hide = btn('qz-link', showTimer ? 'Hide timer' : 'Show timer', function(){ showTimer = !showTimer; hide.textContent = showTimer ? 'Hide timer' : 'Show timer'; tick(); });
+  hide.style.marginLeft = '.6rem'; right.appendChild(hide);
+  head.appendChild(right);
+  quiz.appendChild(head);
+  quiz.appendChild(pills(r, function(i){ return (i === cur ? 'cur ' : '') + (has(i) ? 'ans ' : '') + (flags[i] ? 'flag' : ''); },
+    function(i){ cur = i; render(); }, 'Go to question'));
+
+  var card = el('div', 'qz-card');
+  card.appendChild(el('div', 'qz-q', fmt(item.q)));
+  optionsFor(card, cur, {
+    onPick: function(k){ answers[cur] = (answers[cur] === k) ? null : k; render(); },
+    onType: function(v){ answers[cur] = v; paintPills(r); }
+  });
+  var fl = btn('qz-flagbtn', '⚑ ' + (flags[cur] ? 'Marked for review' : 'Mark for review'), function(){ flags[cur] = !flags[cur]; render(); });
+  fl.setAttribute('aria-pressed', !!flags[cur]);
+  card.appendChild(fl);
+  quiz.appendChild(card);
+
+  var nav = el('div', 'qz-nav'), last = pos === r.length - 1;
+  var prev = btn('qz-btn ghost', '← Previous', function(){ cur = r[pos - 1]; render(); }); prev.disabled = pos === 0;
+  var next = btn('qz-btn', last ? 'Review answers' : 'Next →', function(){ if (last) phase = 'submit'; else cur = r[pos + 1]; render(); });
+  nav.appendChild(prev); nav.appendChild(next);
+  quiz.appendChild(nav);
+  tick();
+}
+function renderSubmit(){
+  var r = range(mod);
+  var head = el('div', 'qz-head');
+  head.appendChild(el('span', 'qz-count', MODS[mod].name + ' · Review your answers'));
+  var t = el('span', 'qz-timer'); t.id = 'qz-timer'; head.appendChild(t);
+  quiz.appendChild(head);
+  var box = el('div', 'qz-card');
+  var un = count(r, function(i){ return !has(i); }), fm = count(r, function(i){ return flags[i]; });
+  box.appendChild(el('p', null, 'Answered: <b>' + (r.length - un) + '</b> of ' + r.length + ' · Unanswered: <b>' + un + '</b> · Marked for review: <b>' + fm + '</b>'));
+  box.appendChild(pills(r, function(i){ return (has(i) ? 'ans ' : '') + (flags[i] ? 'flag' : ''); },
+    function(i){ cur = i; phase = 'test'; render(); }, 'Go back to question'));
+  box.appendChild(el('p', 'qz-note', 'Blue = answered, flag = marked for review. Click a number to go back to that question.'));
+  quiz.appendChild(box);
+  var nav = el('div', 'qz-nav');
+  nav.appendChild(btn('qz-btn ghost', '← Back to questions', function(){ phase = 'test'; render(); }));
+  var sub = btn('qz-btn', 'Submit ' + MODS[mod].name, function(){
+    if (un && !sub.dataset.sure) { sub.dataset.sure = 1; sub.textContent = un + ' unanswered. Submit anyway?'; return; }
+    submitModule(false);
+  });
+  nav.appendChild(sub);
+  quiz.appendChild(nav);
+  tick();
+}
+function renderBreak(){
+  var box = el('div', 'qz-card qz-center');
+  box.appendChild(el('h3', null, (timeUp ? 'Time is up. ' : '') + MODS[mod].name + ' submitted'));
+  box.appendChild(el('p', null, 'Take a short break if you like (the real test allows up to 10 minutes). The next module is <b>' + MODS[mod + 1].name + '</b>: ' + range(mod + 1).length + ' questions, ' + MODS[mod + 1].minutes + ' minutes. The timer starts when you press the button.'));
+  box.appendChild(btn('qz-btn', 'Start ' + MODS[mod + 1].name, function(){ startModule(mod + 1); }));
+  quiz.appendChild(box);
+}
+function renderReview(){
+  var item = Q[reviewIdx];
+  var head = el('div', 'qz-head');
+  head.appendChild(el('span', 'qz-count', 'Review: question ' + (reviewIdx + 1) + ' of ' + Q.length + (MOCK ? ' (' + MODS[modOf(reviewIdx)].name + ')' : '')));
+  head.appendChild(btn('qz-link', 'Back to results', function(){ phase = 'result'; render(); }));
+  quiz.appendChild(head);
+  var card = el('div', 'qz-card');
+  card.appendChild(el('div', 'qz-q', fmt(item.q)));
+  optionsFor(card, reviewIdx, {locked: true, showKey: true});
+  card.appendChild(explanation(reviewIdx));
+  quiz.appendChild(card);
+  var nav = el('div', 'qz-nav');
+  var prev = btn('qz-btn ghost', '← Previous', function(){ reviewIdx--; render(); }); prev.disabled = reviewIdx === 0;
+  var next = btn('qz-btn ghost', 'Next →', function(){ reviewIdx++; render(); }); next.disabled = reviewIdx === Q.length - 1;
+  nav.appendChild(prev); nav.appendChild(next);
+  quiz.appendChild(nav);
+}
+
+/* ---------- results ---------- */
+function breakdown(){
+  var groups = {}, order = [];
+  Q.forEach(function(it, i){
+    var d = it.d; if (!d) return;
+    if (!groups[d]) { groups[d] = [0, 0]; order.push(d); }
+    groups[d][1]++; if (ok(i)) groups[d][0]++;
+  });
+  if (!order.length) return null;
+  var t = el('table', 'qz-dom');
+  t.innerHTML = '<tr><th>Content domain</th><th class="n">Correct</th><th></th></tr>';
+  order.forEach(function(d){
+    var g = groups[d], pct = Math.round(g[0] / g[1] * 100);
+    t.appendChild(el('tr', null, '<td>' + d + '</td><td class="n">' + g[0] + ' / ' + g[1] + ' (' + pct + '%)</td><td style="width:30%"><span class="mini" style="width:' + pct + '%"></span></td>'));
+  });
+  return t;
+}
+function renderResult(){
+  var c = count(idx(), ok), d = count(idx(), has);
+  var box = el('div', 'qz-card qz-result');
+  box.appendChild(el('div', 'big', c + ' / ' + Q.length));
+  box.appendChild(el('p', null, 'Answered ' + d + ' of ' + Q.length + (d < Q.length ? ' (' + (Q.length - d) + ' skipped)' : '') + '.'));
+  if (MOCK && MODS.length > 1) {
+    MODS.forEach(function(m, k){ var r = range(k); box.appendChild(el('p', null, m.name + ': <b>' + count(r, ok) + ' / ' + r.length + '</b>')); });
+  }
+  var bd = breakdown(); if (bd) box.appendChild(bd);
+  if (MOCK) box.appendChild(el('p', 'qz-note', 'This is a raw score (questions correct), not the official 200–800 scaled score.'));
+  box.appendChild(pills(idx(), function(i){ return has(i) ? (ok(i) ? 'ok' : 'bad') : ''; },
+    function(i){ if (MOCK) { phase = 'review'; reviewIdx = i; } else { finished = false; cur = i; } render(); }, 'Review question'));
+  box.appendChild(el('p', null, 'Click a number to review that question' + (MOCK ? ' with its explanation.' : '.')));
+  box.appendChild(btn('qz-btn', MOCK ? 'Retake test' : 'Retake quiz', function(){ reset(); render(); }));
+  quiz.appendChild(box);
+}
+
+function render(){
+  quiz.innerHTML = '';
+  if (MOCK) {
+    if (phase === 'intro') renderIntro();
+    else if (phase === 'test') renderTest();
+    else if (phase === 'submit') renderSubmit();
+    else if (phase === 'break') renderBreak();
+    else if (phase === 'review') renderReview();
+    else renderResult();
+  } else if (finished) renderResult();
+  else renderPractice();
+  typeset(quiz);
+}
+
+/* ---------- text view ---------- */
+function buildText(){
+  var h = '<h2>Questions</h2>', lastMod = -1, open = false;
+  Q.forEach(function(it, i){
+    if (MOCK && modOf(i) !== lastMod) { if (open) h += '</ol>'; lastMod = modOf(i); h += '<h3>' + MODS[lastMod].name + '</h3><ol start="' + (i + 1) + '">'; open = true; }
+    else if (!open) { h += '<ol>'; open = true; }
+    h += '<li><p>' + fmt(it.q) + '</p>';
+    if (isGrid(it)) h += '<p><em>Student-produced response: write your answer as a number.</em></p>';
+    else { h += '<ul class="opts">'; it.o.forEach(function(o, k){ h += '<li>' + L[k] + ') ' + fmt(o) + '</li>'; }); h += '</ul>'; }
+    h += (it.h ? '<p><em>Hint:</em> ' + fmt(it.h) + '</p>' : '') + '</li>';
+  });
+  h += '</ol><h2>Answer key and explanations</h2><ol class="key">';
+  Q.forEach(function(it){ h += '<li><strong>' + ansText(it) + '</strong><br>' + fmt(it.e || '') + '</li>'; });
+  text.innerHTML = h + '</ol>';
+  typeset(text);
+}
+
+function show(view){
+  var isQuiz = view === 'quiz';
+  quiz.hidden = !isQuiz; text.hidden = isQuiz;
+  bQuiz.setAttribute('aria-pressed', isQuiz); bText.setAttribute('aria-pressed', !isQuiz);
+  history.replaceState(null, '', '#' + view);
+}
+bQuiz.onclick = function(){ show('quiz'); };
+bText.onclick = function(){ show('text'); };
+reset(); render(); buildText();
+show(location.hash === '#text' ? 'text' : 'quiz');
+})();
+</script>
+```

@@ -1,0 +1,5 @@
+# Applies to every page in quiz/
+page-layout: article
+title-block-banner: true
+toc: false
+subtitle: "by Stat Mania"

@@ -1,0 +1,13 @@
+---
+title: "SAT Math Quizzes"
+subtitle: "Short practice sets with hints and worked solutions"
+page-layout: article
+listing:
+  contents: "*.qmd"
+  sort: "date desc"
+  type: default
+  categories: false
+  fields: [title, description, date]
+---
+
+Each quiz is built from the Stat Mania question bank. Answer one question at a time with instant feedback, or switch to the text view to print it with the answer key.

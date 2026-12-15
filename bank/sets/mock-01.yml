@@ -1,0 +1,20 @@
+# Digital SAT Math format: 2 modules x 22 questions, 35 minutes each, module 2 harder.
+# Disabled until the bank is large enough (see the "needs vs have" report from build_sets.py).
+# Mocks never repeat a question used by an earlier mock (unique_across_mocks: true) unless you set it to false.
+id: mock-01
+kind: mock
+types: [mcq, grid-in]
+enabled: false
+title: "SAT Math Full-Length Mock Test 1"
+date: "2026-12-15"
+seed: mock-1
+description: "A full-length SAT Math mock test in the Digital SAT format: two 35-minute modules of 22 questions."
+categories: [SAT, Math, Practice]
+time_limit_min: [35, 35]
+modules:
+  - name: Module 1
+    mix: {algebra: 8, advanced-math: 7, problem-solving-data: 4, geometry-trig: 3}
+    filter: {difficulty: [1, 2, 3]}
+  - name: Module 2
+    mix: {algebra: 7, advanced-math: 8, problem-solving-data: 3, geometry-trig: 4}
+    filter: {difficulty: [2, 3]}

@@ -1,0 +1,137 @@
+---
+title: "SAT Prep by Stat Mania"
+pagetitle: "SAT Prep by Stat Mania: learn, practice and take mock tests"
+title-block-style: none
+css: landing.css
+---
+
+```{=html}
+<div class="sat-landing">
+
+<div class="hero">
+  <div class="wrap">
+    <span class="badge"><i></i> Still under active development</span>
+    <h1>Learn it. Practice it.<br><span>Test yourself like it's the real SAT.</span></h1>
+    <p class="lead">A free place to prepare for the SAT: clear explanations, practice questions with worked solutions, interactive quizzes and, soon, full-length mock tests. New material is added regularly.</p>
+    <div class="cta">
+      <a class="btn primary" href="quiz/index.html">Try a practice quiz</a>
+      <a class="btn ghost" href="blog/">Read the SAT blog</a>
+      <a class="btn ghost" href="#about-sat">What is the SAT?</a>
+    </div>
+  </div>
+</div>
+
+<section id="offer">
+  <div class="wrap">
+    <h2>What you can do here</h2>
+    <p class="sub">Three parts that work together: understand a topic, drill it until it is easy, then prove it under test conditions.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="ic">📘</div>
+        <h3>Learn</h3>
+        <p><span class="chip live">Growing</span></p>
+        <p>Short lessons that explain one idea at a time, in plain language, with the reasoning shown and not just the answer.</p>
+        <ul>
+          <li>Math: algebra, advanced math, data analysis, geometry and trigonometry</li>
+          <li>Reading and Writing: grammar, vocabulary in context, evidence and inference</li>
+          <li>Strategy: pacing, using the built-in tools, reviewing mistakes</li>
+        </ul>
+        <a class="more" href="blog/">Browse the lessons →</a>
+      </article>
+
+      <article class="card">
+        <div class="ic">✍️</div>
+        <h3>Practice</h3>
+        <p><span class="chip live">Available now</span></p>
+        <p>Practice questions grouped by domain and difficulty, each with hints and a step-by-step explanation of every answer.</p>
+        <ul>
+          <li>Sample questions from each Math domain</li>
+          <li>Interactive quizzes, one question at a time, with instant feedback</li>
+          <li>Progress counters: answered, left and correct</li>
+          <li>A plain text view of any quiz for printing or offline study</li>
+        </ul>
+        <a class="more" href="quiz/index.html">Take a Math quiz →</a>
+      </article>
+
+      <article class="card">
+        <div class="ic">⏱️</div>
+        <h3>Mock tests</h3>
+        <p><span class="chip soon">Coming soon</span></p>
+        <p>Full-length, timed practice tests that follow the real exam's structure, so test day feels familiar.</p>
+        <ul>
+          <li>Timed Reading and Writing and Math modules</li>
+          <li>An estimated score on the 400 to 1600 scale</li>
+          <li>A review of every question, with the reasoning behind each answer</li>
+          <li>A breakdown by topic to show what to study next</li>
+        </ul>
+        <a class="more" href="#roadmap">See the roadmap →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about-sat" class="alt">
+  <div class="wrap two">
+    <div>
+      <h2>About the SAT</h2>
+      <p class="sub" style="margin-bottom:1rem">The SAT is a standardized test that many colleges and universities use, along with grades and other materials, when deciding on admission. It is run by the College Board, and it is now taken on a computer.</p>
+      <table>
+        <thead><tr><th>Section</th><th>What it tests</th></tr></thead>
+        <tbody>
+          <tr><td><b>Reading and Writing</b></td><td>Reading short passages, understanding words in context, evidence, structure, grammar and punctuation.</td></tr>
+          <tr><td><b>Math</b></td><td>Algebra, advanced math, problem-solving and data analysis, geometry and trigonometry. A calculator is allowed throughout.</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><b>Format:</b> the Digital SAT, taken in the College Board's Bluebook app.</li>
+        <li><b>Adaptive:</b> each section has two modules, and the difficulty of the second depends on how you do on the first.</li>
+        <li><b>Length:</b> about 2 hours 14 minutes, with a short break between sections.</li>
+        <li><b>Scoring:</b> total scores run from 400 to 1600, from two section scores of 200 to 800.</li>
+      </ul>
+      <div class="note">Test dates, fees, registration, score reports and official practice tests are managed by the College Board and can change, so always confirm them on the official site.</div>
+    </div>
+    <div>
+      <h2>Learn more, officially</h2>
+      <p class="sub" style="margin-bottom:1rem">For the latest rules, registration and free official practice, go to the source.</p>
+      <p><a class="btn primary" href="https://satsuite.collegeboard.org/sat" rel="noopener">Official SAT website (College Board) ↗</a></p>
+      <p style="margin-top:1.2rem"><a href="https://satsuite.collegeboard.org/sat/whats-on-the-test" rel="noopener">What's on the test ↗</a><br>
+         <a href="https://satsuite.collegeboard.org/practice" rel="noopener">Official practice ↗</a><br>
+         <a href="https://bluebook.collegeboard.org/" rel="noopener">Bluebook testing app ↗</a></p>
+      <p class="sub" style="font-size:.9rem">SAT Prep by Stat Mania is an independent project and is not affiliated with or endorsed by the College Board. "SAT" is a registered trademark of the College Board.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How to use it</h2>
+    <p class="sub">A simple loop that works for most students.</p>
+    <ol class="steps">
+      <li><b>Learn a topic</b><span>Read the lesson and follow the worked examples.</span></li>
+      <li><b>Practice it</b><span>Do a short quiz. Use the hints, then read the explanation for every question, including the ones you got right.</span></li>
+      <li><b>Review mistakes</b><span>Write down why you were wrong. Patterns show you what to study next.</span></li>
+      <li><b>Test under real conditions</b><span>Take a timed mock test, then repeat the loop on your weakest areas.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="roadmap" class="alt">
+  <div class="wrap">
+    <h2>Roadmap</h2>
+    <p class="sub"><span class="badge" style="font-size:.8rem"><i></i> Still under active development</span> &nbsp;This site is being built in the open, so some parts are unfinished and the content will keep changing.</p>
+    <table>
+      <thead><tr><th>Feature</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td>SAT blog with sample questions and strategy posts</td><td><span class="chip live">Live</span></td></tr>
+        <tr><td>Interactive Math quiz with hints and explanations</td><td><span class="chip live">Live</span></td></tr>
+        <tr><td>More quizzes for every Math domain</td><td><span class="chip soon">In progress</span></td></tr>
+        <tr><td>Reading and Writing lessons and quizzes</td><td><span class="chip soon">Planned</span></td></tr>
+        <tr><td>Full-length timed mock tests with score estimate</td><td><span class="chip soon">Planned</span></td></tr>
+        <tr><td>Progress tracking and topic-by-topic review</td><td><span class="chip soon">Planned</span></td></tr>
+      </tbody>
+    </table>
+    <p>Found a mistake or want a topic covered? Visit the <a href="https://www.statmania.info">Stat Mania portal</a> to get in touch.</p>
+  </div>
+</section>
+</div>
+```

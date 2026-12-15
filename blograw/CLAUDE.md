@@ -25,12 +25,17 @@ A Quarto blog project modelled on `../../br/en` and `../../smroot/blograw`, buil
 - Math: write inline math as `$...$` and display math as `$$...$$`, never `\( \)`. Escape dollar amounts as `\$`.
   Inside JS strings (interactive posts) use `String.raw` so LaTeX backslashes survive.
 - Use real Markdown lists and tables, not pasted bullets. Check every answer and worked solution by hand before publishing.
-- Interactive quizzes use the shared template `_quiz.html` (do not copy its code into posts). Start from `_quiz-template.qmd`:
+- Hand-written interactive blog quizzes use the shared template `_quiz.html` (do not copy its code into posts). Start from `_quiz-template.qmd`:
   the post only defines `window.QUIZ = [{q, o, a, h, e}, ...]` in a raw HTML block and then `{{< include ../_quiz.html >}}`.
   The template shows one question at a time with "Question n of N", answered/left/correct counts, a progress bar, numbered
   jump buttons, Previous/Next/Skip/Finish, a results screen with retake, and an Interactive/Text view toggle (`#quiz`, `#text`).
   It converts `$...$` to MathJax itself and loads MathJax if the page lacks it. Change quiz behaviour in `_quiz.html` only;
   a working example is `posts/interactive-sat-quiz.qmd`.
+
+## Question bank, quizzes and mocks
+
+Moved out of the blog. The bank, set recipes, build script and the generated `quiz/` and `mock/` pages live at the repo root; see `../CLAUDE.md`.
+`_quiz.html` here is a symlink to `../_quiz.html` (the shared template). New quizzes come from the bank, not from hand-written posts.
 
 ## Images
 

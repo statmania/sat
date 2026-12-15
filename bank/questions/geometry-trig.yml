@@ -1,0 +1,203 @@
+- id: geo-0001
+  domain: geometry-trig
+  skill: area-volume
+  difficulty: 2
+  type: mcq
+  q: 'A right circular cylinder has a radius of 3 and a height of 5. What is the volume of the cylinder?'
+  o: ['$15\pi$', '$30\pi$', '$90\pi$', '$45\pi$']
+  a: 3
+  h: 'The volume of a cylinder is $\pi r^2 h$.'
+  e: '$V = \pi (3)^2 (5) = 45\pi$.'
+  status: verified
+
+- id: geo-0002
+  domain: geometry-trig
+  skill: lines-angles-triangles
+  difficulty: 2
+  type: mcq
+  q: 'The measures of the angles of a triangle are $2x^\circ$, $3x^\circ$, and $4x^\circ$. What is the measure, in degrees, of the largest angle?'
+  o: ['$60$', '$80$', '$70$', '$90$']
+  a: 1
+  h: 'The angles of a triangle add up to $180^\circ$.'
+  e: '$2x + 3x + 4x = 9x = 180$, so $x = 20$. The largest angle is $4x = 80$.'
+  status: verified
+
+- id: geo-0003
+  domain: geometry-trig
+  skill: right-triangles-trig
+  difficulty: 2
+  type: mcq
+  q: 'In right triangle $ABC$, the right angle is at $C$ and $\sin A = \frac{3}{5}$. What is the value of $\cos B$?'
+  o: ['$\frac{4}{5}$', '$\frac{3}{4}$', '$\frac{5}{3}$', '$\frac{3}{5}$']
+  a: 3
+  h: 'In a right triangle, the sine of one acute angle equals the cosine of the other.'
+  e: 'Angles $A$ and $B$ are complementary, so $\cos B = \sin A = \frac{3}{5}$.'
+  status: verified
+
+- id: geo-0004
+  domain: geometry-trig
+  skill: circles
+  difficulty: 3
+  type: mcq
+  q: 'A circle in the $xy$-plane has the equation $x^2 + y^2 - 6x + 4y - 12 = 0$. What is the radius of the circle?'
+  o: ['$4$', '$5$', '$12$', '$25$']
+  a: 1
+  h: 'Complete the square in both $x$ and $y$.'
+  e: '$(x^2 - 6x + 9) + (y^2 + 4y + 4) = 12 + 9 + 4$, so $(x - 3)^2 + (y + 2)^2 = 25$. The radius is $\sqrt{25} = 5$.'
+  status: verified
+
+- id: geo-0005
+  domain: geometry-trig
+  skill: area-volume
+  difficulty: 2
+  type: mcq
+  q: 'The diagonal of a square has length $10\sqrt{2}$. What is the area of the square?'
+  o: ['$50$', '$100$', '$200$', '$100\sqrt{2}$']
+  a: 1
+  h: 'The diagonal of a square with side $s$ is $s\sqrt{2}$.'
+  e: '$s\sqrt{2} = 10\sqrt{2}$, so $s = 10$ and the area is $s^2 = 100$.'
+  status: verified
+
+- id: geo-0006
+  domain: geometry-trig
+  skill: circles
+  difficulty: 2
+  type: mcq
+  q: 'A circle has a radius of 8. What is the length of an arc of the circle whose central angle measures $90^\circ$?'
+  o: ['$2\pi$', '$8\pi$', '$16\pi$', '$4\pi$']
+  a: 3
+  h: 'The arc is $\frac{90}{360}$ of the circumference.'
+  e: 'The circumference is $2\pi(8) = 16\pi$. The arc is $\frac{1}{4}$ of that, which is $4\pi$.'
+  status: verified
+
+- id: geo-0007
+  domain: geometry-trig
+  skill: lines-angles-triangles
+  difficulty: 2
+  type: grid-in
+  q: 'Triangle $DEF$ is similar to triangle $ABC$. Side $AB$ has length 6, the corresponding side $DE$ has length 9, and the perimeter of triangle $ABC$ is 20. What is the perimeter of triangle $DEF$?'
+  a: '30'
+  h: 'The ratio of the perimeters of similar triangles equals the ratio of corresponding sides.'
+  e: 'The scale factor is $\frac{9}{6} = 1.5$, so the perimeter of $DEF$ is $20 \cdot 1.5 = 30$.'
+  status: verified
+
+# ---- Batch 2 (draft, awaiting review) ----
+- id: geo-0008
+  domain: geometry-trig
+  skill: area-volume
+  difficulty: 1
+  type: mcq
+  q: 'A rectangular prism has a volume of 240 cubic centimeters. Its base is a rectangle with dimensions 8 centimeters by 6 centimeters. What is the height of the prism, in centimeters?'
+  o: ['$4$', '$5$', '$10$', '$30$']
+  a: 1
+  h: 'Volume equals base area times height.'
+  e: 'The base area is $8 \cdot 6 = 48$, so the height is $\frac{240}{48} = 5$.'
+  status: draft
+
+- id: geo-0009
+  domain: geometry-trig
+  skill: area-volume
+  difficulty: 2
+  type: mcq
+  q: 'A right circular cone has a base radius of 6 and a height of 8. What is the volume of the cone?'
+  o: ['$48\pi$', '$96\pi$', '$144\pi$', '$288\pi$']
+  a: 1
+  h: 'The volume of a cone is $\frac{1}{3}\pi r^2 h$.'
+  e: '$V = \frac{1}{3}\pi (6)^2 (8) = \frac{1}{3}\pi (288) = 96\pi$.'
+  status: draft
+
+- id: geo-0010
+  domain: geometry-trig
+  skill: lines-angles-triangles
+  difficulty: 2
+  type: mcq
+  q: 'Two parallel lines are cut by a transversal. A pair of corresponding angles have measures $(3x + 10)^\circ$ and $(5x - 30)^\circ$. What is the measure, in degrees, of each of these angles?'
+  o: ['$20$', '$70$', '$110$', '$140$']
+  a: 1
+  h: 'Corresponding angles formed by parallel lines are equal.'
+  e: '$3x + 10 = 5x - 30$ gives $x = 20$. Each angle measures $3(20) + 10 = 70$ degrees.'
+  status: draft
+
+- id: geo-0011
+  domain: geometry-trig
+  skill: lines-angles-triangles
+  difficulty: 1
+  type: mcq
+  q: 'An isosceles triangle has a vertex angle measuring $40^\circ$. What is the measure, in degrees, of each base angle?'
+  o: ['$40$', '$60$', '$70$', '$140$']
+  a: 2
+  h: 'The base angles are equal, and the three angles sum to $180^\circ$.'
+  e: 'The two base angles share $180 - 40 = 140$ degrees equally, so each is $70$.'
+  status: draft
+
+- id: geo-0012
+  domain: geometry-trig
+  skill: right-triangles-trig
+  difficulty: 1
+  type: mcq
+  q: 'A 13-foot ladder leans against a vertical wall. The base of the ladder is 5 feet from the wall. How many feet above the ground does the top of the ladder touch the wall?'
+  o: ['$8$', '$12$', '$\sqrt{194}$', '$18$']
+  a: 1
+  h: 'The ladder, wall, and ground form a right triangle. The ladder is the hypotenuse.'
+  e: '$5^2 + h^2 = 13^2$, so $h^2 = 169 - 25 = 144$ and $h = 12$.'
+  status: draft
+
+- id: geo-0013
+  domain: geometry-trig
+  skill: right-triangles-trig
+  difficulty: 3
+  type: mcq
+  q: 'In right triangle $ABC$, the right angle is at $B$, $AB = 8$, and angle $A$ measures $30^\circ$. What is the length of $BC$?'
+  o: ['$4$', '$4\sqrt{3}$', '$\frac{8\sqrt{3}}{3}$', '$8\sqrt{3}$']
+  a: 2
+  h: '$BC$ is opposite angle $A$ and $AB$ is adjacent to it. Which trig ratio relates them?'
+  e: '$\tan A = \frac{BC}{AB}$, so $BC = 8 \tan 30^\circ = 8 \cdot \frac{1}{\sqrt{3}} = \frac{8\sqrt{3}}{3}$.'
+  status: draft
+
+- id: geo-0014
+  domain: geometry-trig
+  skill: circles
+  difficulty: 1
+  type: mcq
+  q: 'In the $xy$-plane, the graph of $(x + 2)^2 + (y - 5)^2 = 49$ is a circle. What are the center and the radius of the circle?'
+  o: ['Center $(-2, 5)$, radius 7', 'Center $(2, -5)$, radius 7', 'Center $(-2, 5)$, radius 49', 'Center $(2, -5)$, radius 49']
+  a: 0
+  h: 'The standard form is $(x - h)^2 + (y - k)^2 = r^2$.'
+  e: 'Comparing with the standard form, $h = -2$, $k = 5$, and $r^2 = 49$, so the center is $(-2, 5)$ and the radius is 7.'
+  status: draft
+
+- id: geo-0015
+  domain: geometry-trig
+  skill: circles
+  difficulty: 2
+  type: mcq
+  q: 'A sector of a circle with radius 6 has an area of $10\pi$. What is the measure, in degrees, of the central angle of the sector?'
+  o: ['$60$', '$90$', '$100$', '$120$']
+  a: 2
+  h: 'The sector area is $\frac{\theta}{360}$ of the circle''s area.'
+  e: 'The circle''s area is $36\pi$. Then $\frac{\theta}{360} = \frac{10\pi}{36\pi} = \frac{5}{18}$, so $\theta = 100$.'
+  status: draft
+
+- id: geo-0016
+  domain: geometry-trig
+  skill: lines-angles-triangles
+  difficulty: 3
+  type: mcq
+  q: 'Triangle $ABC$ is similar to triangle $XYZ$, where $AB$ corresponds to $XY$. $AB = 4$, $XY = 10$, and the area of triangle $ABC$ is 12. What is the area of triangle $XYZ$?'
+  o: ['$30$', '$48$', '$75$', '$120$']
+  a: 2
+  h: 'If lengths scale by a factor $k$, areas scale by $k^2$.'
+  e: 'The scale factor is $\frac{10}{4} = 2.5$, so the area scales by $2.5^2 = 6.25$. The area of $XYZ$ is $12 \cdot 6.25 = 75$.'
+  status: draft
+
+- id: geo-0017
+  domain: geometry-trig
+  skill: right-triangles-trig
+  difficulty: 1
+  type: mcq
+  q: 'If $\cos 40^\circ = \sin k^\circ$, where $0 < k < 90$, what is the value of $k$?'
+  o: ['$40$', '$50$', '$60$', '$140$']
+  a: 1
+  h: 'The sine of an angle equals the cosine of its complement.'
+  e: '$\sin(90^\circ - x) = \cos x$, so $k = 90 - 40 = 50$.'
+  status: draft

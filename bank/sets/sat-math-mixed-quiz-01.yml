@@ -1,0 +1,9 @@
+id: sat-math-mixed-quiz-01
+kind: quiz
+title: "SAT Math Mixed Quiz 1 (Interactive)"
+date: "2026-12-15"
+seed: mixed-1
+description: "A 12-question SAT Math quiz with three questions from each content domain, with hints and worked solutions."
+intro: "Twelve SAT Math questions, three from each of the four content domains, in random order. Use **Interactive quiz** for instant feedback or **Text view** for the full answer key."
+tags: [algebra, advanced-math, data-analysis, geometry]
+mix: {algebra: 3, advanced-math: 3, problem-solving-data: 3, geometry-trig: 3}

@@ -1,0 +1,11 @@
+# Review set: shows DRAFT questions of one domain so you can solve them blind, then check the answer key (Text view).
+# Output goes to _review/ (not published). After checking, set status: verified in bank/questions/*.yml.
+id: review-algebra
+kind: quiz
+drafts: true
+title: "Review drafts: algebra"
+date: "2026-12-15"
+description: "Draft algebra questions awaiting review."
+filter: {domain: algebra}
+count: all
+order: id

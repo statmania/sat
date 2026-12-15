@@ -1,0 +1,40 @@
+# SAT Math taxonomy, following the Digital SAT blueprint (4 domains, 19 skills).
+# Question files must use these slugs. Changing a slug means editing every question that uses it.
+# weight = approximate share of the 44 Math questions on the real test.
+domains:
+  algebra:
+    name: Algebra
+    weight: 0.35
+    skills:
+      linear-equations-one-var: Linear equations in one variable
+      linear-functions: Linear functions
+      linear-equations-two-var: Linear equations in two variables
+      systems-linear: Systems of two linear equations in two variables
+      linear-inequalities: Linear inequalities in one or two variables
+  advanced-math:
+    name: Advanced Math
+    weight: 0.35
+    skills:
+      equivalent-expressions: Equivalent expressions
+      nonlinear-equations-one-var: Nonlinear equations in one variable
+      systems-nonlinear: Systems of equations in two variables (nonlinear)
+      nonlinear-functions: Nonlinear functions
+  problem-solving-data:
+    name: Problem-Solving and Data Analysis
+    weight: 0.15
+    skills:
+      ratios-rates: Ratios, rates, proportional relationships, and units
+      percentages: Percentages
+      one-variable-data: One-variable data (distributions, center, spread)
+      two-variable-data: Two-variable data (models and scatterplots)
+      probability: Probability and conditional probability
+      inference: Inference from sample statistics and margin of error
+      evaluating-claims: Evaluating statistical claims
+  geometry-trig:
+    name: Geometry and Trigonometry
+    weight: 0.15
+    skills:
+      area-volume: Area and volume
+      lines-angles-triangles: Lines, angles, and triangles
+      right-triangles-trig: Right triangles and trigonometry
+      circles: Circles

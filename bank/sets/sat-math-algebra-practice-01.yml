@@ -1,0 +1,10 @@
+id: sat-math-algebra-practice-01
+kind: quiz
+title: "SAT Math Algebra Practice Set 1 (Interactive)"
+date: "2026-12-15"
+description: "Eight SAT Math Algebra questions on linear equations, functions, systems, and inequalities, with hints and worked solutions."
+intro: "Eight Algebra questions, from easy to hard, covering linear equations, linear functions, systems, and inequalities. Use **Interactive quiz** for instant feedback or **Text view** for the full answer key."
+tags: [algebra, linear-equations, systems, inequalities]
+filter: {domain: algebra}
+count: 8
+order: difficulty

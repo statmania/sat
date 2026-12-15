@@ -1,0 +1,227 @@
+- id: adv-0001
+  domain: advanced-math
+  skill: equivalent-expressions
+  difficulty: 1
+  type: mcq
+  q: 'Which of the following is equivalent to $(x + 3)(x - 5)$?'
+  o: ['$x^2 - 15$', '$x^2 + 2x - 15$', '$x^2 - 2x - 15$', '$x^2 - 2x + 15$']
+  a: 2
+  h: 'Multiply every term in the first parentheses by every term in the second.'
+  e: '$x^2 - 5x + 3x - 15 = x^2 - 2x - 15$.'
+  status: verified
+
+- id: adv-0002
+  domain: advanced-math
+  skill: equivalent-expressions
+  difficulty: 2
+  type: mcq
+  q: 'For $x \ne 3$, which of the following is equivalent to $\frac{x^2 - 9}{x - 3}$?'
+  o: ['$x - 3$', '$x + 3$', '$x^2 - 3$', '$\frac{x + 3}{x - 3}$']
+  a: 1
+  h: 'Factor the numerator as a difference of squares.'
+  e: '$x^2 - 9 = (x - 3)(x + 3)$, so the expression equals $x + 3$ for $x \ne 3$.'
+  status: verified
+
+- id: adv-0003
+  domain: advanced-math
+  skill: nonlinear-equations-one-var
+  difficulty: 2
+  type: mcq
+  q: 'What is the sum of the solutions to $x^2 - 7x + 10 = 0$?'
+  o: ['$-7$', '$3$', '$10$', '$7$']
+  a: 3
+  h: 'Factor the quadratic, or use the fact that the sum of the roots is $-b/a$.'
+  e: '$x^2 - 7x + 10 = (x - 2)(x - 5)$, so the solutions are 2 and 5, and their sum is 7.'
+  status: verified
+
+- id: adv-0004
+  domain: advanced-math
+  skill: nonlinear-equations-one-var
+  difficulty: 3
+  type: mcq
+  q: 'In the equation $x^2 + 6x + c = 0$, $c$ is a constant. If the equation has exactly one real solution, what is the value of $c$?'
+  o: ['$3$', '$6$', '$9$', '$36$']
+  a: 2
+  h: 'One real solution means the discriminant $b^2 - 4ac$ equals 0.'
+  e: 'The discriminant is $6^2 - 4(1)(c) = 36 - 4c$. Setting it to 0 gives $c = 9$.'
+  status: verified
+
+- id: adv-0005
+  domain: advanced-math
+  skill: systems-nonlinear
+  difficulty: 3
+  type: mcq
+  q: 'The graphs of $y = x^2 - 4$ and $y = 2x - 1$ intersect in the $xy$-plane. Which of the following is an intersection point with a positive $x$-coordinate?'
+  o: ['$(1, 1)$', '$(4, 7)$', '$(5, 9)$', '$(3, 5)$']
+  a: 3
+  h: 'Set the two expressions for $y$ equal to each other and solve for $x$.'
+  e: '$x^2 - 4 = 2x - 1$ gives $x^2 - 2x - 3 = 0$, so $(x - 3)(x + 1) = 0$ and $x = 3$ or $x = -1$. For $x = 3$, $y = 2(3) - 1 = 5$, so the point is $(3, 5)$.'
+  status: verified
+
+- id: adv-0006
+  domain: advanced-math
+  skill: nonlinear-functions
+  difficulty: 2
+  type: mcq
+  q: 'The function $f$ is defined by $f(x) = 2x^2 - 3x + 1$. What is $f(3)$?'
+  o: ['$10$', '$16$', '$19$', '$28$']
+  a: 0
+  h: 'Substitute 3 for $x$ and follow the order of operations.'
+  e: '$f(3) = 2(9) - 9 + 1 = 18 - 9 + 1 = 10$.'
+  status: verified
+
+- id: adv-0007
+  domain: advanced-math
+  skill: nonlinear-functions
+  difficulty: 3
+  type: mcq
+  q: 'A culture starts with 50 bacteria and the population doubles every 3 days. How many bacteria are in the culture after 12 days?'
+  o: ['$200$', '$400$', '$1{,}600$', '$800$']
+  a: 3
+  h: 'How many 3-day doubling periods fit in 12 days?'
+  e: 'There are $12 \div 3 = 4$ doublings, so the population is $50 \cdot 2^4 = 50 \cdot 16 = 800$.'
+  status: verified
+
+- id: adv-0008
+  domain: advanced-math
+  skill: nonlinear-functions
+  difficulty: 3
+  type: mcq
+  q: 'What is the minimum value of the function $g(x) = x^2 - 8x + 19$?'
+  o: ['$3$', '$4$', '$19$', '$-13$']
+  a: 0
+  h: 'Complete the square, or find the vertex at $x = -b/(2a)$.'
+  e: 'The vertex is at $x = 4$. Then $g(4) = 16 - 32 + 19 = 3$. Equivalently, $g(x) = (x - 4)^2 + 3$, whose minimum is 3.'
+  status: verified
+
+- id: adv-0009
+  domain: advanced-math
+  skill: nonlinear-equations-one-var
+  difficulty: 2
+  type: grid-in
+  q: 'What is the positive solution to $x^2 - 3x - 10 = 0$?'
+  a: '5'
+  h: 'Find two numbers whose product is $-10$ and whose sum is $-3$.'
+  e: '$x^2 - 3x - 10 = (x - 5)(x + 2)$, so the solutions are 5 and $-2$. The positive one is 5.'
+  status: verified
+
+# ---- Batch 2 (draft, awaiting review) ----
+- id: adv-0010
+  domain: advanced-math
+  skill: equivalent-expressions
+  difficulty: 1
+  type: mcq
+  q: 'For $x \ne 0$, which of the following is equivalent to $\frac{6x^2 + 9x}{3x}$?'
+  o: ['$2x + 3$', '$2x + 9$', '$6x + 9$', '$2x^2 + 3$']
+  a: 0
+  h: 'Divide each term of the numerator by $3x$, or factor $3x$ out of the numerator.'
+  e: 'The numerator factors as $3x(2x + 3)$, so the expression equals $2x + 3$.'
+  status: draft
+
+- id: adv-0011
+  domain: advanced-math
+  skill: equivalent-expressions
+  difficulty: 3
+  type: mcq
+  q: 'Which of the following is equivalent to $(2x + 1)^2 - (x - 3)^2$?'
+  o: ['$x^2 + 10x - 8$', '$3x^2 - 2x - 8$', '$3x^2 + 10x - 8$', '$3x^2 + 10x + 10$']
+  a: 2
+  h: 'Expand each square separately, then subtract. Watch the signs.'
+  e: '$(2x + 1)^2 = 4x^2 + 4x + 1$ and $(x - 3)^2 = x^2 - 6x + 9$. Subtracting: $4x^2 + 4x + 1 - x^2 + 6x - 9 = 3x^2 + 10x - 8$.'
+  status: draft
+
+- id: adv-0012
+  domain: advanced-math
+  skill: equivalent-expressions
+  difficulty: 2
+  type: mcq
+  q: 'Which of the following is equivalent to $\sqrt{50} + \sqrt{18}$?'
+  o: ['$\sqrt{68}$', '$8\sqrt{2}$', '$34\sqrt{2}$', '$16\sqrt{2}$']
+  a: 1
+  h: 'Write each radical as a multiple of $\sqrt{2}$.'
+  e: '$\sqrt{50} = 5\sqrt{2}$ and $\sqrt{18} = 3\sqrt{2}$, so the sum is $8\sqrt{2}$.'
+  status: draft
+
+- id: adv-0013
+  domain: advanced-math
+  skill: nonlinear-equations-one-var
+  difficulty: 3
+  type: mcq
+  q: 'What is the solution to the equation $\sqrt{x + 7} = x - 5$?'
+  o: ['$2$', '$5$', '$9$', '$18$']
+  a: 2
+  h: 'Square both sides, solve, and then check each answer in the original equation.'
+  e: 'Squaring gives $x + 7 = x^2 - 10x + 25$, so $x^2 - 11x + 18 = 0$ and $(x - 2)(x - 9) = 0$. Check $x = 2$: $\sqrt{9} = 3$ but $x - 5 = -3$, so 2 is extraneous. Check $x = 9$: $\sqrt{16} = 4 = 9 - 5$. The solution is 9.'
+  status: draft
+
+- id: adv-0014
+  domain: advanced-math
+  skill: nonlinear-equations-one-var
+  difficulty: 1
+  type: mcq
+  q: 'What are all solutions to the equation $2x^2 - 8x = 0$?'
+  o: ['$4$ only', '$0$ and $-4$', '$0$ and $4$', '$2$ and $4$']
+  a: 2
+  h: 'Factor out the common term. Do not divide both sides by $x$, or you lose a solution.'
+  e: '$2x(x - 4) = 0$, so $x = 0$ or $x = 4$.'
+  status: draft
+
+- id: adv-0015
+  domain: advanced-math
+  skill: nonlinear-functions
+  difficulty: 2
+  type: mcq
+  q: 'The value of a car, in dollars, $t$ years after it was purchased is modeled by $V(t) = 24{,}000(0.85)^t$. Which of the following is the best interpretation of $0.85$ in this context?'
+  o: ['The car loses \$0.85 of its value each year.', 'The car''s value each year is 85% of its value the year before.', 'The car''s value will be \$0 after 85 years.', 'The purchase price of the car was \$0.85.']
+  a: 1
+  h: 'In $a \cdot b^t$, what does the base $b$ do each time $t$ increases by 1?'
+  e: 'Each year the value is multiplied by 0.85, so it is 85% of the previous year''s value (a 15% decrease per year).'
+  status: draft
+
+- id: adv-0016
+  domain: advanced-math
+  skill: nonlinear-functions
+  difficulty: 3
+  type: mcq
+  q: 'In the $xy$-plane, a parabola has vertex $(3, -2)$ and passes through the point $(5, 6)$. Which equation defines the parabola?'
+  o: ['$y = (x - 3)^2 - 2$', '$y = 2(x + 3)^2 - 2$', '$y = 4(x - 3)^2 - 2$', '$y = 2(x - 3)^2 - 2$']
+  a: 3
+  h: 'Start from vertex form $y = a(x - h)^2 + k$ and use the extra point to find $a$.'
+  e: 'With vertex $(3, -2)$, $y = a(x - 3)^2 - 2$. Substituting $(5, 6)$ gives $6 = 4a - 2$, so $a = 2$.'
+  status: draft
+
+- id: adv-0017
+  domain: advanced-math
+  skill: systems-nonlinear
+  difficulty: 2
+  type: mcq
+  q: 'How many points of intersection do the graphs of $y = x^2 + 2$ and $y = 2x + 1$ have in the $xy$-plane?'
+  o: ['$0$', '$1$', '$2$', '$3$']
+  a: 1
+  h: 'Set the two expressions equal and look at the resulting quadratic.'
+  e: '$x^2 + 2 = 2x + 1$ gives $x^2 - 2x + 1 = 0$, or $(x - 1)^2 = 0$. There is exactly one solution, $x = 1$, so the graphs meet at one point, $(1, 3)$.'
+  status: draft
+
+- id: adv-0018
+  domain: advanced-math
+  skill: equivalent-expressions
+  difficulty: 2
+  type: mcq
+  q: 'If $(x - 3)(x + k) = x^2 + 2x - 15$ for all values of $x$, where $k$ is a constant, what is the value of $k$?'
+  o: ['$-5$', '$5$', '$3$', '$15$']
+  a: 1
+  h: 'Expand the left side and compare the coefficient of $x$.'
+  e: '$(x - 3)(x + k) = x^2 + (k - 3)x - 3k$. Matching the $x$ coefficient: $k - 3 = 2$, so $k = 5$. Check the constant: $-3(5) = -15$.'
+  status: draft
+
+- id: adv-0019
+  domain: advanced-math
+  skill: nonlinear-functions
+  difficulty: 2
+  type: mcq
+  q: 'The function $h$ is defined by $h(x) = 3 \cdot 2^x$. What is the value of $h(4) - h(2)$?'
+  o: ['$12$', '$24$', '$36$', '$48$']
+  a: 2
+  h: 'Evaluate $h(4)$ and $h(2)$ separately.'
+  e: '$h(4) = 3 \cdot 16 = 48$ and $h(2) = 3 \cdot 4 = 12$, so $h(4) - h(2) = 36$.'
+  status: draft

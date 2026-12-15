@@ -1,0 +1,57 @@
+project:
+  type: website
+  render:
+    - index.qmd
+    - quiz/*.qmd
+    - mock/*.qmd
+  output-dir: "."
+
+website:
+  title: "SAT Prep by Stat Mania"
+  description: "Free SAT preparation by Stat Mania: lessons, practice questions, interactive quizzes and mock tests. Still under active development."
+  site-url: "https://www.statmania.info/sat/"
+  favicon: blog/logo.png
+  open-graph:
+    image: blog/logo.png
+  twitter-card:
+    image: blog/logo.png
+  google-analytics:
+    tracking-id: "G-BEELJ2ZRED"
+  navbar:
+    background: light
+    logo: blog/logo.svg
+    logo-alt: "Stat Mania logo."
+    left:
+      - {href: index.qmd, text: SAT Home, icon: mortarboard}
+      - {href: quiz/index.html, text: Quizzes, icon: patch-question}
+      - {href: mock/index.html, text: Mock Tests, icon: stopwatch}
+      - {href: blog/index.html, text: Blog, icon: house}
+      - {href: blog/tags.html, text: Tags, icon: tags}
+      - {href: blog/categories.html, text: Categories, icon: collection}
+    right:
+      - {href: "https://www.statmania.info", text: Portal, icon: rocket-takeoff}
+      - {href: blog/about.html, text: About, icon: info-circle}
+  page-footer:
+    left: |
+      © 2026 Stat Mania
+
+      Made with [Quarto](https://quarto.org)
+    center:
+      - {text: SAT Home, href: index.qmd}
+      - {text: Blog, href: blog/index.html}
+      - {text: About, href: blog/about.html}
+      - {text: Portal, href: "https://www.statmania.info"}
+      - {text: RSS, href: blog/index.xml}
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: [cosmo, theme-dark.scss]
+    css: [blogkit-styles.css]
+    page-layout: custom
+    toc: false
+    include-after-body: theme-toggle.html
+    include-in-header:
+      text: |
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">

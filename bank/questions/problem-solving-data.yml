@@ -1,0 +1,252 @@
+- id: psd-0001
+  domain: problem-solving-data
+  skill: ratios-rates
+  difficulty: 1
+  type: mcq
+  q: 'A recipe uses 3 cups of flour to make 24 cookies. At this rate, how many cups of flour are needed to make 40 cookies?'
+  o: ['$4$', '$6$', '$8$', '$5$']
+  a: 3
+  h: 'Set up a proportion: $\frac{3}{24} = \frac{x}{40}$.'
+  e: 'Each cookie needs $\frac{3}{24} = \frac{1}{8}$ cup, so 40 cookies need $\frac{40}{8} = 5$ cups.'
+  status: verified
+
+- id: psd-0002
+  domain: problem-solving-data
+  skill: percentages
+  difficulty: 2
+  type: mcq
+  q: 'A jacket has a price of \$80. It is discounted by 25%, and then a 10% sales tax is applied to the discounted price. What is the final price?'
+  o: ['\$62.00', '\$66.00', '\$68.00', '\$70.00']
+  a: 1
+  h: 'Apply the discount first: multiply by $0.75$. Then apply the tax: multiply by $1.10$.'
+  e: 'After the discount the price is $80(0.75) = 60$. With tax it is $60(1.10) = 66$ dollars.'
+  status: verified
+
+- id: psd-0003
+  domain: problem-solving-data
+  skill: one-variable-data
+  difficulty: 2
+  type: mcq
+  q: 'A data set is $4, 7, 7, 9, 13$. If the value 13 is replaced with 30, which of the following describes the change in the mean and the median?'
+  o: ['Only the median changes', 'Both change', 'Neither changes', 'Only the mean changes']
+  a: 3
+  h: 'Compute both statistics before and after, or ask whether the middle value moves.'
+  e: 'The median is the middle value, 7, both before and after. The mean goes from $\frac{40}{5} = 8$ to $\frac{57}{5} = 11.4$. So only the mean changes.'
+  status: verified
+
+- id: psd-0004
+  domain: problem-solving-data
+  skill: two-variable-data
+  difficulty: 2
+  type: mcq
+  q: 'A line of best fit for a data set is $y = 2.5x + 10$, where $x$ is the number of hours a student studied and $y$ is the student''s predicted test score. What score does the model predict for a student who studied 8 hours?'
+  o: ['$20$', '$28$', '$30$', '$40$']
+  a: 2
+  h: 'Substitute $x = 8$.'
+  e: '$y = 2.5(8) + 10 = 20 + 10 = 30$.'
+  status: verified
+
+- id: psd-0005
+  domain: problem-solving-data
+  skill: probability
+  difficulty: 2
+  type: mcq
+  q: 'A bag contains 5 red marbles, 3 blue marbles, and 2 green marbles. One marble is chosen at random. What is the probability that it is not blue?'
+  o: ['$\frac{3}{10}$', '$\frac{1}{2}$', '$\frac{7}{10}$', '$\frac{7}{3}$']
+  a: 2
+  h: 'Count the marbles that are not blue.'
+  e: 'There are $10$ marbles in total and $5 + 2 = 7$ are not blue, so the probability is $\frac{7}{10}$.'
+  status: verified
+
+- id: psd-0006
+  domain: problem-solving-data
+  skill: inference
+  difficulty: 3
+  type: mcq
+  q: 'In a random sample of 400 voters from a city, 52% said they support a new transit plan. The margin of error for this estimate is 5 percentage points. Which of the following conclusions is best supported by this information?'
+  o: ['Exactly 52% of all voters in the city support the plan.', 'It is plausible that between 47% and 57% of all voters in the city support the plan.', 'A majority of voters in the city definitely support the plan.', 'Between 47% and 57% of the 400 sampled voters support the plan.']
+  a: 1
+  h: 'A margin of error describes how far the population value may plausibly be from the sample estimate.'
+  e: 'The estimate is $52\% \pm 5\%$, so it is plausible that the true percentage for all voters is between 47% and 57%. The sample percentage is exactly 52%, and the interval does not guarantee a majority, because it includes values below 50%.'
+  status: verified
+
+# ---- Batch 2 (draft, awaiting review) ----
+- id: psd-0007
+  domain: problem-solving-data
+  skill: ratios-rates
+  difficulty: 2
+  type: mcq
+  q: 'A car travels at a constant speed of 60 miles per hour. There are 5,280 feet in a mile. At this speed, how many feet does the car travel in one second?'
+  o: ['$66$', '$88$', '$96$', '$110$']
+  a: 1
+  h: 'Convert miles to feet, then hours to seconds (3,600 seconds in an hour).'
+  e: 'In one hour the car travels $60 \cdot 5280 = 316{,}800$ feet. Dividing by 3,600 seconds gives $88$ feet per second.'
+  status: draft
+
+- id: psd-0008
+  domain: problem-solving-data
+  skill: ratios-rates
+  difficulty: 2
+  type: mcq
+  q: 'Machine A produces 120 bolts in 8 minutes. Machine B produces 90 bolts in 5 minutes. Both machines run at constant rates. How many more bolts per minute does Machine B produce than Machine A?'
+  o: ['$2$', '$3$', '$4$', '$5$']
+  a: 1
+  h: 'Find each machine''s rate in bolts per minute first.'
+  e: 'Machine A makes $\frac{120}{8} = 15$ bolts per minute and Machine B makes $\frac{90}{5} = 18$ bolts per minute. The difference is $18 - 15 = 3$.'
+  status: draft
+
+- id: psd-0009
+  domain: problem-solving-data
+  skill: ratios-rates
+  difficulty: 2
+  type: mcq
+  q: 'A scale model of a building is built at a scale of $1 : 48$. The actual building is 36 meters tall. What is the height of the model, in centimeters?'
+  o: ['$0.75$', '$7.5$', '$75$', '$750$']
+  a: 2
+  h: 'Convert the building''s height to centimeters before dividing by 48.'
+  e: '36 meters is 3,600 centimeters. The model is $\frac{3600}{48} = 75$ centimeters tall.'
+  status: draft
+
+- id: psd-0010
+  domain: problem-solving-data
+  skill: percentages
+  difficulty: 2
+  type: mcq
+  q: 'After a 20% increase, the price of a ticket is \$90. What was the price of the ticket before the increase?'
+  o: ['\$70', '\$72', '\$75', '\$108']
+  a: 2
+  h: 'The new price is 120% of the original price.'
+  e: 'If the original price is $p$, then $1.2p = 90$, so $p = 75$. The original price was \$75.'
+  status: draft
+
+- id: psd-0011
+  domain: problem-solving-data
+  skill: percentages
+  difficulty: 3
+  type: mcq
+  q: 'The population of a town increased by 10% in 2020 and then decreased by 10% in 2021. Which of the following is true about the population at the end of 2021 compared with the population at the start of 2020?'
+  o: ['It is the same.', 'It is 1% lower.', 'It is 1% higher.', 'It is 10% lower.']
+  a: 1
+  h: 'Percent changes multiply; they do not cancel. Try a starting population of 100.'
+  e: 'Starting at 100: after a 10% increase it is 110, and after a 10% decrease it is $110 \cdot 0.9 = 99$. That is 1% lower than the start.'
+  status: draft
+
+- id: psd-0012
+  domain: problem-solving-data
+  skill: one-variable-data
+  difficulty: 2
+  type: mcq
+  q: 'The table shows the number of books read over the summer by each of 20 students.<table class="qz-table"><tr><th>Books read</th><th>0</th><th>1</th><th>2</th><th>3</th></tr><tr><th>Students</th><td>4</td><td>6</td><td>6</td><td>4</td></tr></table>What is the median number of books read?'
+  o: ['$1$', '$2$', '$1.5$', '$1.25$']
+  a: 2
+  h: 'With 20 values, the median is the average of the 10th and 11th values in order.'
+  e: 'In order, the first 4 values are 0, the next 6 (5th to 10th) are 1, and the next 6 (11th to 16th) are 2. The 10th value is 1 and the 11th is 2, so the median is $\frac{1 + 2}{2} = 1.5$.'
+  status: draft
+
+- id: psd-0013
+  domain: problem-solving-data
+  skill: one-variable-data
+  difficulty: 2
+  type: mcq
+  q: 'The mean of six numbers is 15. A seventh number is added, and the mean of the seven numbers is 17. What is the seventh number?'
+  o: ['$17$', '$23$', '$29$', '$32$']
+  a: 2
+  h: 'Use mean $\times$ count $=$ sum for both groups.'
+  e: 'The six numbers sum to $6 \cdot 15 = 90$. The seven numbers sum to $7 \cdot 17 = 119$. The seventh number is $119 - 90 = 29$.'
+  status: draft
+
+- id: psd-0014
+  domain: problem-solving-data
+  skill: two-variable-data
+  difficulty: 2
+  type: mcq
+  q: 'A used-car website models the asking price of a certain car model with the line of best fit $y = -1.2x + 50$, where $x$ is the age of the car in years and $y$ is the asking price in thousands of dollars. According to the model, which of the following is true?'
+  o: ['The asking price decreases by \$1,200 for each additional year of age.', 'The asking price decreases by \$1.20 for each additional year of age.', 'A new car (age 0) has an asking price of \$500.', 'The asking price increases by \$50,000 each year.']
+  a: 0
+  h: 'Remember that $y$ is in thousands of dollars.'
+  e: 'The slope $-1.2$ means the price falls by 1.2 thousand dollars, or \$1,200, for each additional year. At age 0 the price is \$50,000, not \$500.'
+  status: draft
+
+- id: psd-0015
+  domain: problem-solving-data
+  skill: two-variable-data
+  difficulty: 2
+  type: mcq
+  q: 'The table shows values of $x$ and $y$.<table class="qz-table"><tr><th>$x$</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th>$y$</th><td>5</td><td>10</td><td>20</td><td>40</td></tr></table>Which of the following equations best models the relationship between $x$ and $y$?'
+  o: ['$y = 5x + 5$', '$y = 5x^2 + 5$', '$y = 5 \cdot 2^x$', '$y = 10x$']
+  a: 2
+  h: 'Does $y$ change by the same amount, or by the same factor, each time $x$ increases by 1?'
+  e: '$y$ doubles each time $x$ increases by 1, which is exponential growth: $y = 5 \cdot 2^x$. Check: $5, 10, 20, 40$. The other choices fail at $x = 2$.'
+  status: draft
+
+- id: psd-0016
+  domain: problem-solving-data
+  skill: probability
+  difficulty: 2
+  type: mcq
+  q: 'A survey asked 200 students whether they prefer math or science. The results are shown.<table class="qz-table"><tr><th></th><th>Math</th><th>Science</th></tr><tr><th>11th grade</th><td>30</td><td>50</td></tr><tr><th>12th grade</th><td>50</td><td>70</td></tr></table>If a student who prefers science is selected at random, what is the probability that the student is in 12th grade?'
+  o: ['$\frac{7}{20}$', '$\frac{3}{5}$', '$\frac{7}{12}$', '$\frac{5}{12}$']
+  a: 2
+  h: 'The sample space is only the students who prefer science.'
+  e: '$50 + 70 = 120$ students prefer science, and 70 of them are in 12th grade. The probability is $\frac{70}{120} = \frac{7}{12}$.'
+  status: draft
+
+- id: psd-0017
+  domain: problem-solving-data
+  skill: probability
+  difficulty: 2
+  type: mcq
+  q: 'Two fair six-sided dice are rolled. What is the probability that the sum of the two numbers is 7?'
+  o: ['$\frac{1}{12}$', '$\frac{1}{9}$', '$\frac{1}{6}$', '$\frac{1}{4}$']
+  a: 2
+  h: 'There are 36 equally likely outcomes. List the ones that sum to 7.'
+  e: 'The outcomes that sum to 7 are $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$: 6 of 36, so the probability is $\frac{6}{36} = \frac{1}{6}$.'
+  status: draft
+
+- id: psd-0018
+  domain: problem-solving-data
+  skill: evaluating-claims
+  difficulty: 3
+  type: mcq
+  q: 'A researcher randomly assigned 40 tomato plants in a greenhouse to receive either fertilizer A or fertilizer B, 20 plants each. After 8 weeks, the plants that received fertilizer A were taller on average, and the difference was statistically significant. Which of the following conclusions is best supported by the study?'
+  o: ['Fertilizer A makes every kind of tomato plant in the world grow taller than fertilizer B does.', 'Fertilizer A caused greater growth than fertilizer B in the plants in this study.', 'Fertilizer A will increase the yield of all crops.', 'The plants in the study were taller because they were chosen at random.']
+  a: 1
+  h: 'Random assignment allows a cause-and-effect conclusion. What group does the conclusion apply to?'
+  e: 'Plants were randomly assigned to treatments, so a cause-and-effect conclusion is reasonable for the plants in the study. The 40 plants were not randomly sampled from a larger population, so the result cannot be generalized to all tomato plants or all crops.'
+  status: draft
+
+- id: psd-0019
+  domain: problem-solving-data
+  skill: inference
+  difficulty: 2
+  type: mcq
+  q: 'A principal wants to know how all 1,200 students at her school feel about a later start time. She surveys a random sample of 100 students, and 64 of them favor the later start. Which of the following conclusions is best supported by the sample?'
+  o: ['Exactly 64% of the students at her school favor the later start.', 'Most students in the state favor a later start.', 'It is reasonable to estimate that about 64% of the students at her school favor a later start.', 'Students who were not surveyed do not favor a later start.']
+  a: 2
+  h: 'A random sample supports an estimate for the population it was drawn from, not an exact value or a different population.'
+  e: 'The sample was random, so it is reasonable to estimate that about 64% of the school''s students favor the later start. The sample does not give the exact percentage, and it says nothing about students in the state.'
+  status: draft
+
+- id: psd-0020
+  domain: problem-solving-data
+  skill: inference
+  difficulty: 3
+  type: mcq
+  q: 'A polling organization surveys a random sample of 400 voters and reports a margin of error of 5% at the 95% confidence level. If the organization instead surveys a random sample of 1,600 voters using the same method and confidence level, which of the following is most likely true about the new margin of error?'
+  o: ['It is larger than 5%.', 'It is about 5%.', 'It is about 2.5%.', 'It is about 1.25%.']
+  a: 2
+  h: 'The margin of error is proportional to $\frac{1}{\sqrt{n}}$.'
+  e: 'The sample size is 4 times as large, and $\sqrt{4} = 2$, so the margin of error is about half as large: $5\% \div 2 = 2.5\%$.'
+  status: draft
+
+- id: psd-0021
+  domain: problem-solving-data
+  skill: evaluating-claims
+  difficulty: 2
+  type: mcq
+  q: 'In an observational study, researchers found that people who drink coffee daily had lower rates of a certain disease than people who do not. The researchers did not assign anyone to drink coffee. Which of the following is the most appropriate conclusion?'
+  o: ['Drinking coffee daily prevents the disease.', 'There is an association between daily coffee drinking and lower rates of the disease, but the study does not show that coffee causes the difference.', 'Not drinking coffee causes the disease.', 'Daily coffee drinking has no relationship with the disease.']
+  a: 1
+  h: 'Ask whether participants were randomly assigned to the groups.'
+  e: 'Without random assignment, other differences between coffee drinkers and non-drinkers could explain the result. The data show an association but not causation.'
+  status: draft

@@ -1,0 +1,13 @@
+---
+title: "SAT Math Mock Tests"
+subtitle: "Full-length practice in the Digital SAT format"
+page-layout: article
+listing:
+  contents: "*.qmd"
+  sort: "date desc"
+  type: default
+  categories: false
+  fields: [title, description, date]
+---
+
+Each mock test has two timed modules of 22 questions, like the Digital SAT Math section. The first mock test is on its way. Try a [quiz](../quiz/index.html) in the meantime.
