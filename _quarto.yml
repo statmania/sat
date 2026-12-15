@@ -4,6 +4,7 @@ project:
     - index.qmd
     - quiz/*.qmd
     - mock/*.qmd
+    - account.qmd
   output-dir: "."
 
 website:
@@ -51,7 +52,7 @@ format:
     css: [blogkit-styles.css]
     page-layout: custom
     toc: false
-    include-after-body: theme-toggle.html
+    include-after-body: [theme-toggle.html, auth-include.html]
     include-in-header:
       text: |
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">

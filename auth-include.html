@@ -1,0 +1,28 @@
+<style>
+.sat-auth{display:inline-flex;align-items:center;gap:.5rem;margin-right:.4rem}
+.sat-auth-btn{border:1px solid rgba(128,128,128,.55);background:transparent;color:inherit;border-radius:8px;padding:.25rem .7rem;cursor:pointer;font:inherit;font-size:.85rem}
+.sat-auth-btn:hover{border-color:#0d6efd}
+.sat-auth-btn.big{font-size:1rem;padding:.5rem 1rem}
+.sat-auth-link{font-size:.85rem;text-decoration:none}
+#sat-toast{position:fixed;right:1rem;bottom:1rem;z-index:2000;max-width:22rem;padding:.7rem .9rem;border-radius:10px;background:#1f2937;color:#fff;font-size:.9rem;box-shadow:0 4px 18px rgba(0,0,0,.3);opacity:0;transform:translateY(8px);pointer-events:none;transition:.2s}
+#sat-toast.show{opacity:1;transform:none;pointer-events:auto}
+.sat-toast-btn{margin-left:.3rem;border:0;border-radius:6px;padding:.2rem .6rem;background:#0d6efd;color:#fff;cursor:pointer;font:inherit}
+.sat-done{display:inline-block;margin-left:.6rem;font-size:.8rem;padding:.05rem .5rem;border-radius:99px;background:rgba(25,135,84,.2);border:1px solid #198754}
+.sat-stats{display:flex;flex-wrap:wrap;gap:.8rem;margin:.5rem 0 1rem}
+.sat-stat{flex:1 1 8rem;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:.6rem .8rem;display:flex;flex-direction:column}
+.sat-stat b{font-size:1.5rem}
+.sat-stat span{font-size:.85rem;opacity:.8}
+.sat-table{border-collapse:collapse;width:100%;margin:.4rem 0 1rem}
+.sat-table th,.sat-table td{padding:.35rem .6rem;border-bottom:1px solid rgba(128,128,128,.35);text-align:left}
+.sat-table td.n{white-space:nowrap;text-align:right}
+.sat-mini{display:inline-block;height:6px;border-radius:99px;background:#22c55e;vertical-align:middle}
+.sat-link{border:0;background:none;color:#dc3545;cursor:pointer;padding:0;font:inherit;text-decoration:underline;margin-top:1rem}
+</style>
+<script>
+(function () {
+  var s = [].slice.call(document.scripts).map(function (x) { return x.src; })
+    .filter(function (u) { return u.indexOf('site_libs/') > -1; })[0];
+  if (!s) return;
+  import(s.split('site_libs/')[0] + 'sat-auth.js').catch(function (e) { console.warn('sat-auth not loaded', e); });
+})();
+</script>

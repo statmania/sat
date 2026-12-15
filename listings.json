@@ -1,13 +1,13 @@
 [
   {
-    "listing": "/mock/index.html",
-    "items": []
-  },
-  {
     "listing": "/quiz/index.html",
     "items": [
       "/quiz/sat-math-algebra-practice-01.html",
       "/quiz/sat-math-mixed-quiz-01.html"
     ]
+  },
+  {
+    "listing": "/mock/index.html",
+    "items": []
   }
 ]

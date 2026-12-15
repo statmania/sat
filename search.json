@@ -1,17 +1,17 @@
 [
   {
-    "objectID": "mock/index.html",
-    "href": "mock/index.html",
-    "title": "SAT Math Mock Tests",
+    "objectID": "account.html",
+    "href": "account.html",
+    "title": "My progress",
     "section": "",
-    "text": "Each mock test has two timed modules of 22 questions, like the Digital SAT Math section. The first mock test is on its way. Try a quiz in the meantime.\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Loading…"
   },
   {
-    "objectID": "quiz/sat-math-algebra-practice-01.html",
-    "href": "quiz/sat-math-algebra-practice-01.html",
-    "title": "SAT Math Algebra Practice Set 1 (Interactive)",
+    "objectID": "quiz/sat-math-mixed-quiz-01.html",
+    "href": "quiz/sat-math-mixed-quiz-01.html",
+    "title": "SAT Math Mixed Quiz 1 (Interactive)",
     "section": "",
-    "text": "Eight Algebra questions, from easy to hard, covering linear equations, linear functions, systems, and inequalities. Use Interactive quiz for instant feedback or Text view for the full answer key.\n\n\n\nThe four SAT Math content domains.\n\n\n\n\n\n\n\n  Interactive quiz\n  Text view"
+    "text": "Twelve SAT Math questions, three from each of the four content domains, in random order. Use Interactive quiz for instant feedback or Text view for the full answer key.\n\n\n\nThe four SAT Math content domains.\n\n\n\n\n\n\n\n  Interactive quiz\n  Text view"
   },
   {
     "objectID": "quiz/index.html",
@@ -21,10 +21,17 @@
     "text": "Each quiz is built from the Stat Mania question bank. Answer one question at a time with instant feedback, or switch to the text view to print it with the answer key.\n\n\n\n\n\n\n\n\n\nSAT Math Algebra Practice Set 1 (Interactive)\n\n\nEight SAT Math Algebra questions on linear equations, functions, systems, and inequalities, with hints and worked solutions.\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\nSAT Math Mixed Quiz 1 (Interactive)\n\n\nA 12-question SAT Math quiz with three questions from each content domain, with hints and worked solutions.\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "quiz/sat-math-mixed-quiz-01.html",
-    "href": "quiz/sat-math-mixed-quiz-01.html",
-    "title": "SAT Math Mixed Quiz 1 (Interactive)",
+    "objectID": "quiz/sat-math-algebra-practice-01.html",
+    "href": "quiz/sat-math-algebra-practice-01.html",
+    "title": "SAT Math Algebra Practice Set 1 (Interactive)",
     "section": "",
-    "text": "Twelve SAT Math questions, three from each of the four content domains, in random order. Use Interactive quiz for instant feedback or Text view for the full answer key.\n\n\n\nThe four SAT Math content domains.\n\n\n\n\n\n\n\n  Interactive quiz\n  Text view"
+    "text": "Eight Algebra questions, from easy to hard, covering linear equations, linear functions, systems, and inequalities. Use Interactive quiz for instant feedback or Text view for the full answer key.\n\n\n\nThe four SAT Math content domains.\n\n\n\n\n\n\n\n  Interactive quiz\n  Text view"
+  },
+  {
+    "objectID": "mock/index.html",
+    "href": "mock/index.html",
+    "title": "SAT Math Mock Tests",
+    "section": "",
+    "text": "Each mock test has two timed modules of 22 questions, like the Digital SAT Math section. The first mock test is on its way. Try a quiz in the meantime.\n\n\n\n\n\n\n\n\nNo matching items"
   }
 ]
